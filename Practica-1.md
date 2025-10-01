@@ -38,47 +38,48 @@ Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los 
 * Manual testing completado con criterios de aceptación 
 * Demo aceptada por PO 
 
-Proceso de Revisión de Código 
-Quién: Mínimo 1 tech lead + 1 reviewer adicional 
-Cuándo: <24h días laborables, <4h hotfixes 
-Criterios: Funcionalidad, legibilidad, performance, security, testing 
-Proceso: PR → Review → Max 3 iteraciones → Approval → Merge 
-Estándares de Testing 
-Cobertura Mínima:
-Unit Tests: ≥80% código nuevo
-Integration Tests: endpoints principales 
-E2E Tests: user journeys críticos
-Quality Gates: 
-Build falla si coverage <80%
-Vulnerabilidades críticas bloquean release
+### Proceso de Revisión de Código 
+* Quién: Mínimo 1 tech lead + 1 reviewer adicional 
+* Cuándo: <24h días laborables, <4h hotfixes 
+* Criterios: Funcionalidad, legibilidad, performance, security, testing 
+* Proceso: PR → Review → Max 3 iteraciones → Approval → Merge 
+* Estándares de Testing 
+* Cobertura Mínima:
+* Unit Tests: ≥80% código nuevo
+* Integration Tests: endpoints principales 
+* E2E Tests: user journeys críticos
+* Quality Gates: 
+* Build falla si coverage <80%
+* Vulnerabilidades críticas bloquean release
 
-Herramientas
-Gestión de proyecto: Flutter
-Comunicación: Discord
-Documentación: LaTex
-Código:GitHub
-CI/CD: Docker
+### Herramientas
+* Gestión de proyecto: Flutter
+* Comunicación: Discord
+* Documentación: LaTex
+* Código:GitHub
+* CI/CD: Docker
 
-Visibilidad y Seguimiento
+### Visibilidad y Seguimiento
 Métricas a seguir:
-Burndown chart: Seguimiento del progreso frente a la planificación.
-Cycle time: Tiempo que tarda una tarea desde que se empieza hasta que se entrega.
-Defect density: Nº de errores detectados por entrega.
-Frecuencia de reporting:
-Reporte semanal en la reunión de Sprint Review (domingos a las 10:00 am).
-Reporte rápido de incidencias en el daily standup.
+* Burndown chart: Seguimiento del progreso frente a la planificación.
+* Cycle time: Tiempo que tarda una tarea desde que se empieza hasta que se entrega.
+* Defect density: Nº de errores detectados por entrega.
+* Frecuencia de reporting:
+* Reporte semanal en la reunión de Sprint Review (domingos a las 10:00 am).
+* Reporte rápido de incidencias en el daily standup.
 
-Dashboard:
-Ubicación: Tablero de GitHub Projects (sincronizado con Issues).
-Responsable: Tech Lead (Eduardo Gómez Almendral), con apoyo del Scrum Master para mantenerlo actualizado.
+### Dashboard:
+* Ubicación: Tablero de GitHub Projects (sincronizado con Issues).
+* Responsable: Tech Lead (Eduardo Gómez Almendral), con apoyo del Scrum Master para mantenerlo actualizado.
 
-4. Recursos de Apoyo
-Documentación del proyecto: La documentación se desarrollará usando google documents
-Contactos de escalación: Los profesores referentes a ASEE (para el desarrollo del proyecto) y GPS (para la documentación y gestión)
-5. Entregables
-Incrementos de producto: Según los requisitos que se establezcan y la evolución del proyecto, se irán incorporando nuevas funcionalidades hasta el máximo establecido por los profesores.
-Documentación: Se debe realizar la documentación de cada práctica propuesta por los profesores, también se tendrá que documentar todo lo hablado y definido en las reuniones.
-Reportes: En caso de problemas encontrados, se deberán comunicar por el grupo de WhatsApp adjuntando una explicación del error o problema encontrado, ya sea propio o de otro compañero, y si fuera preciso se tendrá que enviar una foto o vídeo.
+### Recursos de Apoyo
+* Documentación del proyecto: La documentación se desarrollará usando google documents
+* Contactos de escalación: Los profesores referentes a ASEE (para el desarrollo del proyecto) y GPS (para la documentación y gestión)
+
+### Entregables
+* Incrementos de producto: Según los requisitos que se establezcan y la evolución del proyecto, se irán incorporando nuevas funcionalidades hasta el máximo establecido por los profesores.
+* Documentación: Se debe realizar la documentación de cada práctica propuesta por los profesores, también se tendrá que documentar todo lo hablado y definido en las reuniones.
+* Reportes: En caso de problemas encontrados, se deberán comunicar por el grupo de WhatsApp adjuntando una explicación del error o problema encontrado, ya sea propio o de otro compañero, y si fuera preciso se tendrá que enviar una foto o vídeo.
 
 ## Definición de la idea o producto a desarrollar.
 
