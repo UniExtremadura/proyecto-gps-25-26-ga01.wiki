@@ -16,27 +16,27 @@ Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los 
   * DevOps/QA: Manahen García Garrido
   * Scrum Master: Rubén Tie Corbacho Pérez
 
-Reuniones
-Daily Standup: Diario excepto domingos y festivos a las 22:30 pm, con una duración límite de diez minutos.
-Sprint Planning: Se desarrollará los domingos a las 10:30 am, con una duración límite de 10 minutos.
-Sprint Review: Se desarrollará los domingos a las 10:00 am, con una duración límite de 10 minutos.
-Sprint Retrospective: Se desarrollará los domingos a las 10:10 am, con una duración límite de 10 minutos.
-Refinement: Se desarrollará los domingos a las 10:20 am, con una duración límite de 10 minutos.
+### Reuniones
+* Daily Standup: Diario excepto domingos y festivos a las 22:30 pm, con una duración límite de diez minutos.
+* Sprint Planning: Se desarrollará los domingos a las 10:30 am, con una duración límite de 10 minutos.
+* Sprint Review: Se desarrollará los domingos a las 10:00 am, con una duración límite de 10 minutos.
+* Sprint Retrospective: Se desarrollará los domingos a las 10:10 am, con una duración límite de 10 minutos.
+* Refinement: Se desarrollará los domingos a las 10:20 am, con una duración límite de 10 minutos.
 
-Calidad Técnica 
-Definition of Ready (DoR) 
-Historia con formato "Como [usuario], quiero [funcionalidad], para [beneficio]" 
-Criterios de aceptación claros (Given/When/Then) 
-Estimación completada por el equipo 
-Dependencias técnicas identificadas
-Mockups disponibles si aplica 
-Definition of Done (DoD) 
-Código implementado siguiendo coding standards 
-Code review aprobado por tech lead 
-Unit tests ≥80% coverage en código nuevo 
-CI/CD pipeline verde (build, tests, security scan) 
-Manual testing completado con criterios de aceptación 
-Demo aceptada por PO 
+### Calidad Técnica 
+* Definition of Ready (DoR) 
+* Historia con formato "Como [usuario], quiero [funcionalidad], para [beneficio]" 
+* Criterios de aceptación claros (Given/When/Then) 
+* Estimación completada por el equipo 
+* Dependencias técnicas identificadas
+* Mockups disponibles si aplica 
+* Definition of Done (DoD) 
+* Código implementado siguiendo coding standards 
+* Code review aprobado por tech lead 
+* Unit tests ≥80% coverage en código nuevo 
+* CI/CD pipeline verde (build, tests, security scan) 
+* Manual testing completado con criterios de aceptación 
+* Demo aceptada por PO 
 
 Proceso de Revisión de Código 
 Quién: Mínimo 1 tech lead + 1 reviewer adicional 
