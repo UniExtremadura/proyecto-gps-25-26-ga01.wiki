@@ -100,7 +100,7 @@ Métricas a seguir:
 ## Priorización de los requisitos. 
 
 
-## Estimación de los requisitos.
+## de los requisitos.
 
 
 ## Estimación del proyecto.
