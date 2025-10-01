@@ -12,23 +12,23 @@ Está basado en un desarrollo en planes, el cuál funciona bien si se aplica a p
 ## Definición del proceso de desarrollo.
 ### Roles
 Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los miembros del equipo:
->   * Product Owner: Adrián Tercero Pérez
->   * Tech Lead: Eduardo Gómez Almendral
->   * DevOps/QA: Manahen García Garrido
->   * Scrum Master: Rubén Tie Corbacho Pérez
+>   * **Product Owner**: Adrián Tercero Pérez
+>   * **Tech Lead**: Eduardo Gómez Almendral
+>   * **DevOps/QA**: Manahen García Garrido
+>   * **Scrum Master**: Rubén Tie Corbacho Pérez
 
 ### Reuniones
-> * Daily Standup: Diario excepto domingos y festivos a las 22:30 pm, con una duración límite de diez minutos.
-> * Sprint Planning: Se desarrollará los domingos a las 10:30 am, con una duración límite de 10 minutos.
-> * Sprint Review: Se desarrollará los domingos a las 10:00 am, con una duración límite de 10 minutos.
-> * Sprint Retrospective: Se desarrollará los domingos a las 10:10 am, con una duración límite de 10 minutos.
-> * Refinement: Se desarrollará los domingos a las 10:20 am, con una duración límite de 10 minutos.
+> * **Daily Standup**: Diario excepto domingos y festivos a las 22:30 pm, con una duración límite de diez minutos.
+> * **Sprint Planning**: Se desarrollará los domingos a las 10:30 am, con una duración límite de 10 minutos.
+> * **Sprint Review**: Se desarrollará los domingos a las 10:00 am, con una duración límite de 10 minutos.
+> * **Sprint Retrospective**: Se desarrollará los domingos a las 10:10 am, con una duración límite de 10 minutos.
+> * **Refinement**: Se desarrollará los domingos a las 10:20 am, con una duración límite de 10 minutos.
 
 ### Calidad Técnica 
 **Definition of Ready (DoR)** 
 > * Historia con formato "Como [usuario], quiero [funcionalidad], para [beneficio]" 
-> * Criterios de aceptación claros (Given/When/Then) 
-> * Estimación completada por el equipo 
+> * Criterios de aceptación claros(Given/When/Then) 
+> * Estimación completada por el equipo
 > * Dependencias técnicas identificadas
 > * Mockups disponibles si aplica 
 
@@ -41,53 +41,114 @@ Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los 
 > * Demo aceptada por PO 
 
 ### Proceso de Revisión de Código 
-> * Quién: Mínimo 1 tech lead + 1 reviewer adicional 
-> * Cuándo: <24h días laborables, <4h hotfixes 
-> * Criterios: Funcionalidad, legibilidad, performance, security, testing 
-> * Proceso: PR → Review → Max 3 iteraciones → Approval → Merge 
+> * **Quién**: Mínimo 1 tech lead + 1 reviewer adicional 
+> * **Cuándo**: <24h días laborables, <4h hotfixes 
+> * **Criterios**: Funcionalidad, legibilidad, performance, security, testing 
+> * **Proceso**: PR → Review → Max 3 iteraciones → Approval → Merge 
 > * Estándares de Testing 
-> * Cobertura Mínima:
-> * Unit Tests: ≥80% código nuevo
-> * Integration Tests: endpoints principales 
-> * E2E Tests: user journeys críticos
-> * Quality Gates: 
+
+**Cobertura Mínima**
+
+> * **Unit Tests**: ≥80% código nuevo
+> * **Integration Tests**: endpoints principales 
+> * **E2E Tests**: user journeys críticos
+
+**Quality gates**
+
 > * Build falla si coverage <80%
 > * Vulnerabilidades críticas bloquean release
 
 ### Herramientas
-> * Gestión de proyecto: Flutter
-> * Comunicación: Discord
-> * Documentación: LaTex
-> * Código:GitHub
-> * CI/CD: Docker
+> * **Gestión de proyecto**: Flutter
+> * **Comunicación**: Discord
+> * **Documentación**: LaTex
+> * **Código**:GitHub
+> * **CI/CD**: Docker
 
 ### Visibilidad y Seguimiento
 Métricas a seguir:
-> * Burndown chart: Seguimiento del progreso frente a la planificación.
-> * Cycle time: Tiempo que tarda una tarea desde que se empieza hasta que se entrega.
-> * Defect density: Nº de errores detectados por entrega.
-> * Frecuencia de reporting:
+> * **Burndown chart**: Seguimiento del progreso frente a la planificación.
+> * **Cycle time**: Tiempo que tarda una tarea desde que se empieza hasta que se entrega.
+> * **Defect density**: Nº de errores detectados por entrega.
+
+**Frecuencia de reporting**
+
 > * Reporte semanal en la reunión de Sprint Review (domingos a las 10:00 am).
 > * Reporte rápido de incidencias en el daily standup.
 
 ### Dashboard:
-> * Ubicación: Tablero de GitHub Projects (sincronizado con Issues).
-> * Responsable: Tech Lead (Eduardo Gómez Almendral), con apoyo del Scrum Master para mantenerlo actualizado.
+> * **Ubicación**: Tablero de GitHub Projects (sincronizado con Issues).
+> * **Responsable**: Tech Lead (Eduardo Gómez Almendral), con apoyo del Scrum Master para mantenerlo actualizado.
 
 ### Recursos de Apoyo
-> * Documentación del proyecto: La documentación se desarrollará usando google documents
-> * Contactos de escalación: Los profesores referentes a ASEE (para el desarrollo del proyecto) y GPS (para la documentación y gestión)
+> * **Documentación del proyecto**: La documentación se desarrollará usando google documents
+> * **Contactos de escalación**: Los profesores referentes a ASEE (para el desarrollo del proyecto) y GPS (para la documentación y gestión)
 
 ### Entregables
-> * Incrementos de producto: Según los requisitos que se establezcan y la evolución del proyecto, se irán incorporando nuevas funcionalidades hasta el máximo establecido por los profesores.
-> * Documentación: Se debe realizar la documentación de cada práctica propuesta por los profesores, también se tendrá que documentar todo lo hablado y definido en las reuniones.
-> * Reportes: En caso de problemas encontrados, se deberán comunicar por el grupo de WhatsApp adjuntando una explicación del error o problema encontrado, ya sea propio o de otro compañero, y si fuera preciso se tendrá que enviar una foto o vídeo.
+> * **Incrementos de producto**: Según los requisitos que se establezcan y la evolución del proyecto, se irán incorporando nuevas funcionalidades hasta el máximo establecido por los profesores.
+> * **Documentación**: Se debe realizar la documentación de cada práctica propuesta por los profesores, también se tendrá que documentar todo lo hablado y definido en las reuniones.
+> * **Reportes**: En caso de problemas encontrados, se deberán comunicar por el grupo de WhatsApp adjuntando una explicación del error o problema encontrado, ya sea propio o de otro compañero, y si fuera preciso se tendrá que enviar una foto o vídeo.
 
 ## Definición de la idea o producto a desarrollar.
 Se realizará una aplicación móvil que permita el consumo musical por parte de los usuarios. Los usuarios objetivos serán aquellas personas con un gusto por la música y permitirá, entre otras funcionalidades, escuchar música, descargarla y compartirla mediante enlaces. 
 
 ## Definición de los requisitos.
 
+### Requisitos funcionales
+
+**Reproducción y descubrimiento de música**
+
+> * **Transmisión de música**: creación de listas de reproducción, reproducción simple, pausa, avance/retroceso.
+> * **Motor de búsqueda de contenido**: encontrar música, álbumes o artistas.
+> * **Consultar canciones y álbumes**: búsqueda mediante barra o perfiles de artistas.
+> * **Filtros por género, fecha y precio**: refinamiento de resultados en el motor de búsqueda.
+> * **Recomendaciones**: sugerencias basadas en biblioteca, me gustas y hábitos de escucha.
+> * **Trending y contenido destacado**: mostrar canciones/álbumes populares según reproducciones y ventas.
+
+
+**Interacción de usuarios**
+
+> * **Características de la interacción social**: comentar, dar me gusta.
+> * **Valoraciones**: puntuación numérica, título, descripción, fecha, autor.
+> * **Notificaciones push**: informar sobre lanzamientos, descuentos o contenido exclusivo.
+> * **Gestión de perfiles de usuarios**: edición de datos personales, listas de reproducción, artistas seguidos, foto de perfil; en artistas: nombre artístico, banner, cuenta bancaria.
+
+**Gestión de artistas y contenido**
+> * **Gestión de canciones y álbumes**: crear, modificar, borrar.
+> * **Control de archivos multimedia**: imágenes de perfil, portadas, subida de audio.
+> * **Administración de géneros musicales**: alta de nuevos géneros por administradores.
+> * **Gestionar colaboraciones entre artistas**: TODO
+
+**Compras y monetización**
+
+> * **Compra de canciones y álbumes**: mediante pasarelas de pago.
+> * **Integración de mercancías**: venta de productos físicos (CDs, vinilos, camisetas).
+
+**Gestión de compras**
+
+> * Órdenes de compra (fecha, estado, pago, tracking).
+> * Detalles de pedido (cantidad, formato, precio).
+> * Direcciones de envío.
+> * Estados de pago (confirmación).
+
+**Analítica**
+
+> * **Análisis para artistas**: estadísticas de escucha, ventas, interacciones (likes, comentarios).
+> * **Estadísticas de artista**: copias vendidas, lanzamientos, formatos más vendidos, distribución de ventas.
+> * **Métricas de usuario**: patrones de escucha, géneros favoritos, frecuencia de compra.
+> * **Datos agregados**: tendencias generales, rankings de popularidad.
+
+### Requisitos no funcionales
+
+> * **Rendimiento**: el sistema debe permitir la transmisión de música sin interrupciones.
+> * **Escalabilidad**: soportar un alto número de usuarios concurrentes y catálogos grandes.
+> * **Seguridad**: cifrado de datos personales y financieros, cumplimiento con normas (ej. PCI-DSS para pagos).
+> * **Usabilidad**: interfaz intuitiva y fácil de usar en diferentes dispositivos.
+> * **Accesibilidad**: cumplir estándares de accesibilidad web (ej. WCAG).
+> * **Disponibilidad**: sistema online 24/7 con mínima caída.
+> * **Compatibilidad**: acceso desde web, móvil (iOS/Android).
+> * **Mantenibilidad**: arquitectura modular que permita agregar nuevas funciones sin afectar a las existentes.
+> * **Privacidad**: protección de datos de usuarios según normativas (ej. GDPR/LOPD).
 
 ## Relaciones entre requisitos.
 
