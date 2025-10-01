@@ -26,18 +26,18 @@ Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los 
 
 ### Calidad Técnica 
 * Definition of Ready (DoR) 
-* Historia con formato "Como [usuario], quiero [funcionalidad], para [beneficio]" 
-* Criterios de aceptación claros (Given/When/Then) 
-* Estimación completada por el equipo 
-* Dependencias técnicas identificadas
-* Mockups disponibles si aplica 
+> * Historia con formato "Como [usuario], quiero [funcionalidad], para [beneficio]" 
+> * Criterios de aceptación claros (Given/When/Then) 
+> * Estimación completada por el equipo 
+> * Dependencias técnicas identificadas
+> * Mockups disponibles si aplica 
 * Definition of Done (DoD) 
-* Código implementado siguiendo coding standards 
-* Code review aprobado por tech lead 
-* Unit tests ≥80% coverage en código nuevo 
-* CI/CD pipeline verde (build, tests, security scan) 
-* Manual testing completado con criterios de aceptación 
-* Demo aceptada por PO 
+> * Código implementado siguiendo coding standards 
+> * Code review aprobado por tech lead 
+> * Unit tests ≥80% coverage en código nuevo 
+> * CI/CD pipeline verde (build, tests, security scan) 
+> * Manual testing completado con criterios de aceptación 
+> * Demo aceptada por PO 
 
 ### Proceso de Revisión de Código 
 * Quién: Mínimo 1 tech lead + 1 reviewer adicional 
