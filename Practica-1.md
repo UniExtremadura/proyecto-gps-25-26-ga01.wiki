@@ -1,4 +1,4 @@
-# Planificación Práctica 1
+`std::cout >> "hola"`# Planificación Práctica 1
 ## Definición de la empresa de desarrollo software
 Bandcamp es una tienda de música en línea y una comunidad musical en línea donde fans apasionados descubren artistas que adoran, se conectan con ellos y los apoyan directamente, además de una plataforma de lanzamiento y de promoción para artistas independientes. Abrió su web en septiembre de 2008, y en 2012 posee un catálogo de más de 5 millones de canciones, más de 600.000 álbumes procedentes de 183 países. El 2 de marzo de 2022, Bandcamp fue adquirida por Epic Games.
 
