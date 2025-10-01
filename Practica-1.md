@@ -75,13 +75,13 @@ Métricas a seguir:
 > * Responsable: Tech Lead (Eduardo Gómez Almendral), con apoyo del Scrum Master para mantenerlo actualizado.
 
 ### Recursos de Apoyo
-* Documentación del proyecto: La documentación se desarrollará usando google documents
-* Contactos de escalación: Los profesores referentes a ASEE (para el desarrollo del proyecto) y GPS (para la documentación y gestión)
+> * Documentación del proyecto: La documentación se desarrollará usando google documents
+> * Contactos de escalación: Los profesores referentes a ASEE (para el desarrollo del proyecto) y GPS (para la documentación y gestión)
 
 ### Entregables
-* Incrementos de producto: Según los requisitos que se establezcan y la evolución del proyecto, se irán incorporando nuevas funcionalidades hasta el máximo establecido por los profesores.
-* Documentación: Se debe realizar la documentación de cada práctica propuesta por los profesores, también se tendrá que documentar todo lo hablado y definido en las reuniones.
-* Reportes: En caso de problemas encontrados, se deberán comunicar por el grupo de WhatsApp adjuntando una explicación del error o problema encontrado, ya sea propio o de otro compañero, y si fuera preciso se tendrá que enviar una foto o vídeo.
+> * Incrementos de producto: Según los requisitos que se establezcan y la evolución del proyecto, se irán incorporando nuevas funcionalidades hasta el máximo establecido por los profesores.
+> * Documentación: Se debe realizar la documentación de cada práctica propuesta por los profesores, también se tendrá que documentar todo lo hablado y definido en las reuniones.
+> * Reportes: En caso de problemas encontrados, se deberán comunicar por el grupo de WhatsApp adjuntando una explicación del error o problema encontrado, ya sea propio o de otro compañero, y si fuera preciso se tendrá que enviar una foto o vídeo.
 
 ## Definición de la idea o producto a desarrollar.
 Se realizará una aplicación móvil que permita el consumo musical por parte de los usuarios. Los usuarios objetivos serán aquellas personas con un gusto por la música y permitirá, entre otras funcionalidades, escuchar música, descargarla y compartirla mediante enlaces. 
