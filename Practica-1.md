@@ -151,6 +151,65 @@ Se realizará una aplicación móvil que permita el consumo musical por parte de
 > * **Privacidad**: protección de datos de usuarios según normativas (ej. GDPR/LOPD).
 
 ## Relaciones entre requisitos.
+### Flujo de Publicación de Contenido
+**Proceso**
+> * El artista envía metadata de la canción/álbum junto con archivos multimedia
+> * El componente de autenticación valida la identidad y permisos del artista
+> * El componente de gestión de contenidos procesa y almacena la información
+> * Se actualiza el índice de búsqueda para incluir el nuevo contenido
+> * El sistema de estadísticas registra el nuevo lanzamiento
+> * Se notifica a los seguidores del artista sobre el nuevo contenido
+
+**Datos intercambiados**
+> * Metadata musical (título, descripción, géneros, colaboradores)
+> * Archivos binarios (audio, imágenes)
+> * Información de precios por formato
+> * Identificadores de usuario y sesión
+### Flujo de Compra
+**Proceso**
+> * El usuario selecciona productos y formatos en el frontend
+> * El carrito se sincroniza con el componente de comercio electrónico
+> * Se inicia el proceso de pago con validación de datos
+> * Una vez confirmado el pago, se crea la orden en el sistema
+> * Se actualiza la biblioteca del usuario con los productos adquiridos
+> * Se genera confirmación y se prepara el envío (si aplica)
+
+**Datos intercambiados**
+> * Información de productos y precios
+> * Datos de pago y facturación
+> * Direcciones de envío
+> * Estados de orden y seguimiento
+> * Confirmaciones de transacción
+### Flujo de Descubrimiento
+**Proceso**
+> * El usuario realiza una búsqueda o solicita recomendaciones
+> * El motor de búsqueda consulta los índices y aplica filtros
+> * El sistema de recomendaciones analiza el historial del usuario
+> * Se combinan resultados de búsqueda con sugerencias personalizadas
+> * Se ordenan los resultados por relevancia y popularidad
+> * Se presenta el contenido al usuario con metadata enriquecida
+
+**Datos intercambiados**
+> * Términos de búsqueda y filtros aplicados
+> * Historial de comportamiento del usuario
+> * Métricas de popularidad y tendencias
+> * Resultados ordenados y paginados
+> * Metadata de productos y artistas
+### Flujo de Valoraciones
+**Proceso**
+> * El usuario envía una valoración para un producto específico
+> * Se valida que el usuario haya adquirido el producto en el formato correspondiente
+> * La valoración se almacena y se asocia al producto
+> * Se actualiza la puntuación promedio del producto
+> * Las estadísticas del artista se actualizan con la nueva valoración
+> * La valoración influye en el sistema de recomendaciones
+
+**Datos intercambiados**
+> * Puntuaciones numéricas y comentarios textuales
+> * Identificadores de usuario y producto
+> * Formato específico valorado
+> * Historial de compras para validación
+> * Métricas actualizadas de productos
 
 
 ## Tener en cuenta la granularidad de los requisitos.
