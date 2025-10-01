@@ -6,6 +6,8 @@ Bandcamp es una tienda de música en línea y una comunidad musical en línea do
 El proceso de desarrollo que se va a seguir es el modelo SCRUM.
 Scrum es un enfoque ágil para desarrollar productos y servicios innovadores, es un marco de trabajo sencillo, centrado en las personas y basado en valores como honestidad, apertura, valentía, respeto, enfoque, confianza, empoderamiento y colaboración.
 
+***
+
 Está basado en un desarrollo en planes, el cuál funciona bien si se aplica a problemas bien definidos, predecibles y con pocas probabilidades de sufrir cambios significativos. Este planteamiento es perfecto para el producto a desarrollar. 
 
 
