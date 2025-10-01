@@ -25,13 +25,13 @@ Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los 
 > * Refinement: Se desarrollará los domingos a las 10:20 am, con una duración límite de 10 minutos.
 
 ### Calidad Técnica 
-* Definition of Ready (DoR) 
+**Definition of Ready (DoR)** 
 > * Historia con formato "Como [usuario], quiero [funcionalidad], para [beneficio]" 
 > * Criterios de aceptación claros (Given/When/Then) 
 > * Estimación completada por el equipo 
 > * Dependencias técnicas identificadas
 > * Mockups disponibles si aplica 
-* Definition of Done (DoD) 
+**Definition of Done (DoD)** 
 > * Código implementado siguiendo coding standards 
 > * Code review aprobado por tech lead 
 > * Unit tests ≥80% coverage en código nuevo 
