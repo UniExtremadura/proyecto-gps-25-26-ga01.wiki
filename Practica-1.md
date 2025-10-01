@@ -31,6 +31,7 @@ Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los 
 > * Estimación completada por el equipo 
 > * Dependencias técnicas identificadas
 > * Mockups disponibles si aplica 
+
 **Definition of Done (DoD)** 
 > * Código implementado siguiendo coding standards 
 > * Code review aprobado por tech lead 
