@@ -12,17 +12,17 @@ Está basado en un desarrollo en planes, el cuál funciona bien si se aplica a p
 ## Definición del proceso de desarrollo.
 ### Roles
 Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los miembros del equipo:
-  * Product Owner: Adrián Tercero Pérez
-  * Tech Lead: Eduardo Gómez Almendral
-  * DevOps/QA: Manahen García Garrido
-  * Scrum Master: Rubén Tie Corbacho Pérez
+>   * Product Owner: Adrián Tercero Pérez
+>   * Tech Lead: Eduardo Gómez Almendral
+>   * DevOps/QA: Manahen García Garrido
+>   * Scrum Master: Rubén Tie Corbacho Pérez
 
 ### Reuniones
-* Daily Standup: Diario excepto domingos y festivos a las 22:30 pm, con una duración límite de diez minutos.
-* Sprint Planning: Se desarrollará los domingos a las 10:30 am, con una duración límite de 10 minutos.
-* Sprint Review: Se desarrollará los domingos a las 10:00 am, con una duración límite de 10 minutos.
-* Sprint Retrospective: Se desarrollará los domingos a las 10:10 am, con una duración límite de 10 minutos.
-* Refinement: Se desarrollará los domingos a las 10:20 am, con una duración límite de 10 minutos.
+> * Daily Standup: Diario excepto domingos y festivos a las 22:30 pm, con una duración límite de diez minutos.
+> * Sprint Planning: Se desarrollará los domingos a las 10:30 am, con una duración límite de 10 minutos.
+> * Sprint Review: Se desarrollará los domingos a las 10:00 am, con una duración límite de 10 minutos.
+> * Sprint Retrospective: Se desarrollará los domingos a las 10:10 am, con una duración límite de 10 minutos.
+> * Refinement: Se desarrollará los domingos a las 10:20 am, con una duración límite de 10 minutos.
 
 ### Calidad Técnica 
 * Definition of Ready (DoR) 
@@ -40,38 +40,38 @@ Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los 
 > * Demo aceptada por PO 
 
 ### Proceso de Revisión de Código 
-* Quién: Mínimo 1 tech lead + 1 reviewer adicional 
-* Cuándo: <24h días laborables, <4h hotfixes 
-* Criterios: Funcionalidad, legibilidad, performance, security, testing 
-* Proceso: PR → Review → Max 3 iteraciones → Approval → Merge 
-* Estándares de Testing 
-* Cobertura Mínima:
-* Unit Tests: ≥80% código nuevo
-* Integration Tests: endpoints principales 
-* E2E Tests: user journeys críticos
-* Quality Gates: 
-* Build falla si coverage <80%
-* Vulnerabilidades críticas bloquean release
+> * Quién: Mínimo 1 tech lead + 1 reviewer adicional 
+> * Cuándo: <24h días laborables, <4h hotfixes 
+> * Criterios: Funcionalidad, legibilidad, performance, security, testing 
+> * Proceso: PR → Review → Max 3 iteraciones → Approval → Merge 
+> * Estándares de Testing 
+> * Cobertura Mínima:
+> * Unit Tests: ≥80% código nuevo
+> * Integration Tests: endpoints principales 
+> * E2E Tests: user journeys críticos
+> * Quality Gates: 
+> * Build falla si coverage <80%
+> * Vulnerabilidades críticas bloquean release
 
 ### Herramientas
-* Gestión de proyecto: Flutter
-* Comunicación: Discord
-* Documentación: LaTex
-* Código:GitHub
-* CI/CD: Docker
+> * Gestión de proyecto: Flutter
+> * Comunicación: Discord
+> * Documentación: LaTex
+> * Código:GitHub
+> * CI/CD: Docker
 
 ### Visibilidad y Seguimiento
 Métricas a seguir:
-* Burndown chart: Seguimiento del progreso frente a la planificación.
-* Cycle time: Tiempo que tarda una tarea desde que se empieza hasta que se entrega.
-* Defect density: Nº de errores detectados por entrega.
-* Frecuencia de reporting:
-* Reporte semanal en la reunión de Sprint Review (domingos a las 10:00 am).
-* Reporte rápido de incidencias en el daily standup.
+> * Burndown chart: Seguimiento del progreso frente a la planificación.
+> * Cycle time: Tiempo que tarda una tarea desde que se empieza hasta que se entrega.
+> * Defect density: Nº de errores detectados por entrega.
+> * Frecuencia de reporting:
+> * Reporte semanal en la reunión de Sprint Review (domingos a las 10:00 am).
+> * Reporte rápido de incidencias en el daily standup.
 
 ### Dashboard:
-* Ubicación: Tablero de GitHub Projects (sincronizado con Issues).
-* Responsable: Tech Lead (Eduardo Gómez Almendral), con apoyo del Scrum Master para mantenerlo actualizado.
+> * Ubicación: Tablero de GitHub Projects (sincronizado con Issues).
+> * Responsable: Tech Lead (Eduardo Gómez Almendral), con apoyo del Scrum Master para mantenerlo actualizado.
 
 ### Recursos de Apoyo
 * Documentación del proyecto: La documentación se desarrollará usando google documents
