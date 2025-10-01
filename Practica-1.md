@@ -10,7 +10,7 @@ Está basado en un desarrollo en planes, el cuál funciona bien si se aplica a p
 
 
 ## Definición del proceso de desarrollo.
-###Roles
+### Roles
 Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los miembros del equipo:
   * Product Owner: Adrián Tercero Pérez
   * Tech Lead: Eduardo Gómez Almendral
@@ -100,7 +100,7 @@ Métricas a seguir:
 ## Priorización de los requisitos. 
 
 
-## Estimación de los .
+## Estimación de los requisitos.
 
 
 ## Estimación del proyecto.
