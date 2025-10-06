@@ -213,7 +213,11 @@ Se realizará una aplicación móvil que permita el consumo musical por parte de
 
 
 ## Tener en cuenta la granularidad de los requisitos.
+Es fundamental definir los requisitos con un nivel de detalle adecuado que permita su correcta comprensión, implementación y verificación. Cada requisito debe ser claro, medible y alcanzable, evitando tanto formulaciones demasiado generales que dificulten su validación, como descripciones excesivamente técnicas que limiten la flexibilidad del desarrollo.
 
+La granularidad debe ser coherente entre los distintos tipos de requisitos —funcionales, no funcionales y de proceso—, de modo que todos puedan descomponerse fácilmente en historias de usuario o tareas dentro del marco de trabajo Scrum. Esto garantiza una mejor trazabilidad, facilita la planificación y estimación de esfuerzo, y mejora la calidad global del producto.
+
+Asimismo, se recomienda revisar periódicamente la redacción de los requisitos durante las reuniones de Refinement para asegurar que el nivel de granularidad se mantiene consistente con la evolución del proyecto.
 
 ## Cálculo del esfuerzo del equipo.
 
