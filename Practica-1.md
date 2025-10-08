@@ -58,11 +58,11 @@
 
 ### Resultado Final Deseado
 
-- ✅ Aplicación móvil nativa funcional (iOS y Android)
-- ✅ Desarrollada con Flutter para multiplataforma
-- ✅ Sistema de pagos integrado
-- ✅ Dashboard de analíticas para artistas
-- ✅ Motor de recomendaciones básico
+- Aplicación móvil nativa funcional (iOS y Android)
+- Desarrollada con Flutter para multiplataforma
+- Sistema de pagos integrado
+- Dashboard de analíticas para artistas
+- Motor de recomendaciones básico
 
 ---
 
@@ -91,12 +91,12 @@ Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los 
 - **Complejidad técnica**: Arquitectura de microservicios que se beneficia de desarrollo iterativo
 
 #### Características del modelo adoptado
-- ⏱️ Sprints de 1 semana
-- 🗣️ Daily Stand-ups (20:00-22:00h)
-- 📋 Sprint Planning al inicio de cada sprint
-- 🔍 Sprint Review al final de cada sprint
-- 🔄 Sprint Retrospective para mejora continua
-- 📝 Refinamiento del Product Backlog continuo
+- Sprints de 1 semana
+- Daily Stand-ups (20:00-22:00h)
+- Sprint Planning al inicio de cada sprint
+- Sprint Review al final de cada sprint
+- Sprint Retrospective para mejora continua
+- Refinamiento del Product Backlog continuo
 
 ---
 
@@ -148,19 +148,19 @@ Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los 
 ### Definition of Ready (DoR)
 
 Una historia está lista para el sprint cuando:
-- ✅ Tiene criterios de aceptación claros
-- ✅ El equipo técnico entiende qué construir
-- ✅ Tiene estimación de esfuerzo
-- ✅ No tiene dependencias bloqueantes
+- Tiene criterios de aceptación claros
+- El equipo técnico entiende qué construir
+- Tiene estimación de esfuerzo
+- No tiene dependencias bloqueantes
 
 ### Definition of Done (DoD)
 
 Una tarea está completada cuando:
-- ✅ Código implementado y revisado (PR aprobado)
-- ✅ Pruebas unitarias pasando
-- ✅ Documentación técnica actualizada (ADRs si aplica)
-- ✅ Desplegado en entorno de preproducción
-- ✅ Aceptado por el Product Owner
+- Código implementado y revisado (PR aprobado)
+- Pruebas unitarias pasando
+- Documentación técnica actualizada (ADRs si aplica)
+- Desplegado en entorno de preproducción
+- Aceptado por el Product Owner
 
 ### Supuestos Técnicos
 
@@ -176,19 +176,19 @@ Una tarea está completada cuando:
 
 ### Restricciones Técnicas
 
-- ⏱️ **Tiempo**: 1 mes de desarrollo
-- 👥 **Equipo**: 4 personas con roles definidos
-- 🕐 **Horario**: 20:00-22:00h (1.5-2h diarias)
-- 🎵 **Formatos de audio**: .mp3, .wav, .flac, .midi
-- 📱 **Plataformas**: iOS 13+ y Android 9+
-- ☁️ **Infraestructura**: Sin servidor propio (AWS, Firebase, etc.)
+- **Tiempo**: 1 mes de desarrollo
+- **Equipo**: 4 personas con roles definidos
+- **Horario**: 20:00-22:00h (1.5-2h diarias)
+- **Formatos de audio**: .mp3, .wav, .flac, .midi
+- **Plataformas**: iOS 13+ y Android 9+
+- **Infraestructura**: Sin servidor propio (AWS, Firebase, etc.)
 
 ### Supuestos de Negocio
 
-- 🎓 El proyecto es académico, no comercial (por ahora)
-- 💳 No se implementará sistema de pagos real (solo simulación)
-- 📜 No se requiere cumplimiento legal completo (GDPR simplificado)
-- 📦 El merchandising físico será representativo, sin logística real
+- El proyecto es académico, no comercial (por ahora)
+- No se implementará sistema de pagos real (solo simulación)
+- No se requiere cumplimiento legal completo (GDPR simplificado)
+- El merchandising físico será representativo, sin logística real
 
 ---
 
@@ -646,10 +646,10 @@ Una tarea está completada cuando:
 ### 7.1 Criterios de División
 
 Una historia debe dividirse si:
-- ⚠️ Estimación > 16 horas para un desarrollador
-- ⚠️ Involucra más de 2 microservicios
-- ⚠️ Tiene dependencias externas complejas
-- ⚠️ Requiere investigación técnica
+- Estimación > 16 horas para un desarrollador
+- Involucra más de 2 microservicios
+- Tiene dependencias externas complejas
+- Requiere investigación técnica
 
 ### 7.2 Descomposición de Historias en Tareas
 
@@ -741,22 +741,6 @@ RF-TRA-01 (Búsqueda) ← TRANSVERSAL
 - **Días laborables**: 5 días
 - **Horas-esfuerzo totales por sprint**: 8h/día × 5 días = **40 horas**
 - **Horas-esfuerzo por desarrollador/sprint**: 10 horas
-
----
-
-## Información Adicional
-
-### Enlaces Útiles
-- [Repositorio del Proyecto](#)
-- [Tablero Scrum](#)
-- [Documentación Técnica](#)
-
-### Glosario
-- **DoR**: Definition of Ready
-- **DoD**: Definition of Done
-- **WIP**: Work In Progress
-- **CI/CD**: Continuous Integration/Continuous Deployment
-- **ADR**: Architecture Decision Record
 
 ---
 
