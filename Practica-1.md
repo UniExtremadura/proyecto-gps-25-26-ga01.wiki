@@ -1,237 +1,763 @@
-# Planificación Práctica 1
-## Definición de la empresa de desarrollo software
-Bandcamp es una tienda de música en línea y una comunidad musical en línea donde fans apasionados descubren artistas que adoran, se conectan con ellos y los apoyan directamente, además de una plataforma de lanzamiento y de promoción para artistas independientes. Abrió su web en septiembre de 2008, y en 2012 posee un catálogo de más de 5 millones de canciones, más de 600.000 álbumes procedentes de 183 países. El 2 de marzo de 2022, Bandcamp fue adquirida por Epic Games.
+# Audira - Aplicación Móvil tipo Bandcamp
 
-## Identificación del modelo del proceso de desarrollo a seguir.
-El proceso de desarrollo que se va a seguir es el modelo SCRUM.
-Scrum es un enfoque ágil para desarrollar productos y servicios innovadores, es un marco de trabajo sencillo, centrado en las personas y basado en valores como honestidad, apertura, valentía, respeto, enfoque, confianza, empoderamiento y colaboración.
+## Tabla de Contenidos
+1. [Definición de la Empresa](#1-definición-de-la-empresa-de-desarrollo-software)
+2. [Definición de la Idea o Producto](#2-definición-de-la-idea-o-producto-a-desarrollar)
+3. [Definición del Equipo](#3-definición-de-equipo)
+4. [Modelo del Proceso de Desarrollo](#4-identificación-del-modelo-del-proceso-de-desarrollo)
+5. [Proceso de Desarrollo](#5-definición-del-proceso-de-desarrollo)
+6. [Requisitos](#6-requisitos)
+7. [Granularidad de Requisitos](#7-granularidad-de-requisitos)
+8. [Relaciones entre Requisitos](#8-relaciones-entre-requisitos)
+9. [Capacidad del Equipo](#9-cálculo-de-la-capacidad-del-equipo)
 
-Está basado en un desarrollo en planes, el cuál funciona bien si se aplica a problemas bien definidos, predecibles y con pocas probabilidades de sufrir cambios significativos. Este planteamiento es perfecto para el producto a desarrollar. 
+---
 
+## 1. Definición de la Empresa de Desarrollo Software
 
-## Definición del proceso de desarrollo.
-### Roles
+**Bandcamp** es una tienda de música en línea y una comunidad musical en línea donde fans apasionados descubren artistas que adoran, se conectan con ellos y los apoyan directamente, además de una plataforma de lanzamiento y de promoción para artistas independientes.
+
+- **Lanzamiento**: Septiembre 2008
+- **Catálogo (2012)**: Más de 5 millones de canciones, más de 600.000 álbumes de 183 países
+- **Adquisición**: 2 de marzo de 2022 por Epic Games
+
+---
+
+## 2. Definición de la Idea o Producto a Desarrollar
+
+### Contexto del Proyecto
+
+**Nombre**: Audira
+
+**Descripción**: Aplicación móvil multiplataforma (iOS y Android) que replica las funcionalidades principales de Bandcamp, permitiendo a artistas independientes publicar, gestionar y vender su música directamente a los usuarios, mientras los consumidores pueden descubrir, comprar y gestionar su biblioteca musical.
+
+### Objetivos Estratégicos
+
+#### Para Artistas
+- Proporcionar una plataforma para subir y gestionar su contenido musical
+- Ofrecer herramientas de análisis sobre el rendimiento de su música
+- Facilitar la venta directa de canciones, álbumes y merchandising
+
+#### Para Usuarios/Consumidores
+- Descubrir música nueva mediante recomendaciones personalizadas
+- Comprar y descargar música de forma segura
+- Organizar su biblioteca y listas de reproducción
+
+#### Para la Plataforma
+- Crear una experiencia de usuario fluida y moderna
+- Garantizar escalabilidad mediante arquitectura de microservicios
+- Establecer un sistema de monetización viable
+
+### Idea de Negocio
+
+- **Modelo de ingresos**: Comisión sobre ventas (15% para la plataforma, 85% para el artista)
+- **Público objetivo**: 
+  - Artistas independientes que buscan control total sobre su música
+  - Consumidores interesados en música independiente y alternativa
+- **Propuesta de valor**: Conexión directa artista-consumidor sin intermediarios
+
+### Resultado Final Deseado
+
+- ✅ Aplicación móvil nativa funcional (iOS y Android)
+- ✅ Desarrollada con Flutter para multiplataforma
+- ✅ Sistema de pagos integrado
+- ✅ Dashboard de analíticas para artistas
+- ✅ Motor de recomendaciones básico
+
+---
+
+## 3. Definición de Equipo
+
 Para tener una buena gestión del trabajo, se repartirán los 4 roles entre los miembros del equipo:
->   * **Product Owner**: Adrián Tercero Pérez
->   * **Tech Lead**: Eduardo Gómez Almendral
->   * **DevOps/QA**: Manahen García Garrido
->   * **Scrum Master**: Rubén Tie Corbacho Pérez
 
-### Reuniones
-> * **Daily Standup**: Diario excepto domingos y festivos a las 22:30 pm, con una duración límite de diez minutos.
-> * **Sprint Planning**: Se desarrollará los domingos a las 10:30 am, con una duración límite de 10 minutos.
-> * **Sprint Review**: Se desarrollará los domingos a las 10:00 am, con una duración límite de 10 minutos.
-> * **Sprint Retrospective**: Se desarrollará los domingos a las 10:10 am, con una duración límite de 10 minutos.
-> * **Refinement**: Se desarrollará los domingos a las 10:20 am, con una duración límite de 10 minutos.
+| Rol | Miembro | Responsabilidades |
+|-----|---------|-------------------|
+| **Product Owner** | Adrián Tercero Pérez | Definir los objetivos del proyecto, priorizar tareas y representar las necesidades del cliente |
+| **Tech Lead** | Eduardo Gómez Almendral | Decisiones técnicas y guiar al equipo en el desarrollo del producto |
+| **DevOps/QA** | Manahen García Garrido | Integración continua, despliegues y control de calidad del software |
+| **Scrum Master** | Rubén Tie Corbacho Pérez | Facilitar la metodología Scrum, eliminar obstáculos y asegurar comunicación |
 
-### Calidad Técnica 
-**Definition of Ready (DoR)** 
-> * Historia con formato "Como [usuario], quiero [funcionalidad], para [beneficio]" 
-> * Criterios de aceptación claros(Given/When/Then) 
-> * Estimación completada por el equipo
-> * Dependencias técnicas identificadas
-> * Mockups disponibles si aplica 
+---
 
-**Definition of Done (DoD)** 
-> * Código implementado siguiendo coding standards 
-> * Code review aprobado por tech lead 
-> * Unit tests ≥80% coverage en código nuevo 
-> * CI/CD pipeline verde (build, tests, security scan) 
-> * Manual testing completado con criterios de aceptación 
-> * Demo aceptada por PO 
+## 4. Identificación del Modelo del Proceso de Desarrollo
 
-### Proceso de Revisión de Código 
-> * **Quién**: Mínimo 1 tech lead + 1 reviewer adicional 
-> * **Cuándo**: <24h días laborables, <4h hotfixes 
-> * **Criterios**: Funcionalidad, legibilidad, performance, security, testing 
-> * **Proceso**: PR → Review → Max 3 iteraciones → Approval → Merge 
-> * Estándares de Testing 
+### Modelo Seleccionado: **SCRUM**
 
-**Cobertura Mínima**
+#### Justificación
+- **Requisitos cambiantes**: El proyecto tiene requisitos que pueden evolucionar durante el desarrollo
+- **Entrega incremental**: Se pueden entregar funcionalidades por sprints
+- **Equipo pequeño**: 4 personas con roles definidos
+- **Duración limitada**: 1 mes requiere iteraciones cortas y feedback continuo
+- **Complejidad técnica**: Arquitectura de microservicios que se beneficia de desarrollo iterativo
 
-> * **Unit Tests**: ≥80% código nuevo
-> * **Integration Tests**: endpoints principales 
-> * **E2E Tests**: user journeys críticos
+#### Características del modelo adoptado
+- ⏱️ Sprints de 1 semana
+- 🗣️ Daily Stand-ups (20:00-22:00h)
+- 📋 Sprint Planning al inicio de cada sprint
+- 🔍 Sprint Review al final de cada sprint
+- 🔄 Sprint Retrospective para mejora continua
+- 📝 Refinamiento del Product Backlog continuo
 
-**Quality gates**
+---
 
-> * Build falla si coverage <80%
-> * Vulnerabilidades críticas bloquean release
+## 5. Definición del Proceso de Desarrollo
 
-### Herramientas
-> * **Gestión de proyecto**: Flutter
-> * **Comunicación**: Discord
-> * **Documentación**: LaTex
-> * **Código**:GitHub
-> * **CI/CD**: Docker
+### Ceremonias y Artefactos
 
-### Visibilidad y Seguimiento
-Métricas a seguir:
-> * **Burndown chart**: Seguimiento del progreso frente a la planificación.
-> * **Cycle time**: Tiempo que tarda una tarea desde que se empieza hasta que se entrega.
-> * **Defect density**: Nº de errores detectados por entrega.
+#### Sprint Planning (2h máximo)
+- **Cuándo**: Primer día de cada sprint
+- **Participantes**: Todo el equipo
+- **Objetivo**: Definir el Sprint Goal y seleccionar ítems del Product Backlog
+- **Salida**: Sprint Backlog con tareas estimadas
 
-**Frecuencia de reporting**
+#### Daily Stand-up (15 minutos)
+- **Cuándo**: Cada día dentro del horario acordado (20:00h)
+- **Formato**: Tres preguntas:
+  - ¿Qué hice ayer?
+  - ¿Qué haré hoy?
+  - ¿Tengo algún impedimento?
+- **Nota**: Si no hay trabajo diario, avisar 30 min antes
 
-> * Reporte semanal en la reunión de Sprint Review (domingos a las 10:00 am).
-> * Reporte rápido de incidencias en el daily standup.
+#### Sprint Review (20 minutos máximo)
+- **Cuándo**: Último día del sprint
+- **Participantes**: Todo el equipo
+- **Objetivo**: Demostrar el incremento funcional
+- **Salida**: Feedback para el Product Backlog
 
-### Dashboard:
-> * **Ubicación**: Tablero de GitHub Projects (sincronizado con Issues).
-> * **Responsable**: Tech Lead (Eduardo Gómez Almendral), con apoyo del Scrum Master para mantenerlo actualizado.
+#### Sprint Retrospective (20 minutos máximo)
+- **Cuándo**: Después de la Review
+- **Objetivo**: Identificar mejoras en el proceso
+- **Formato**: Start-Stop-Continue
+- **Salida**: Acciones de mejora con responsable y fecha
 
-### Recursos de Apoyo
-> * **Documentación del proyecto**: La documentación se desarrollará usando google documents
-> * **Contactos de escalación**: Los profesores referentes a ASEE (para el desarrollo del proyecto) y GPS (para la documentación y gestión)
+#### Backlog Refinement
+- **Frecuencia**: Continua durante el sprint
+- **Objetivo**: Preparar historias para próximos sprints (mínimo 2 sprints adelante)
 
-### Entregables
-> * **Incrementos de producto**: Según los requisitos que se establezcan y la evolución del proyecto, se irán incorporando nuevas funcionalidades hasta el máximo establecido por los profesores.
-> * **Documentación**: Se debe realizar la documentación de cada práctica propuesta por los profesores, también se tendrá que documentar todo lo hablado y definido en las reuniones.
-> * **Reportes**: En caso de problemas encontrados, se deberán comunicar por el grupo de WhatsApp adjuntando una explicación del error o problema encontrado, ya sea propio o de otro compañero, y si fuera preciso se tendrá que enviar una foto o vídeo.
+### Flujo de Trabajo
 
-## Definición de la idea o producto a desarrollar.
-Se realizará una aplicación móvil que permita el consumo musical por parte de los usuarios. Los usuarios objetivos serán aquellas personas con un gusto por la música y permitirá, entre otras funcionalidades, escuchar música, descargarla y compartirla mediante enlaces. 
+#### Work In Progress (WIP)
+- **Límite**: 3 items simultáneos por equipo
+- **Razón**: Fomentar la finalización antes de iniciar nuevas tareas
 
-## Definición de los requisitos.
+#### Timeboxing
+- **Tareas**: Máximo 3 daily stand-ups (3 días)
+- **Reuniones**: 20 minutos máximo
+- **Bloqueos**: Máximo 48h antes de escalar
 
-### Requisitos funcionales
+### Definition of Ready (DoR)
 
-**Reproducción y descubrimiento de música**
+Una historia está lista para el sprint cuando:
+- ✅ Tiene criterios de aceptación claros
+- ✅ El equipo técnico entiende qué construir
+- ✅ Tiene estimación de esfuerzo
+- ✅ No tiene dependencias bloqueantes
 
-> * **Transmisión de música**: creación de listas de reproducción, reproducción simple, pausa, avance/retroceso.
-> * **Motor de búsqueda de contenido**: encontrar música, álbumes o artistas.
-> * **Consultar canciones y álbumes**: búsqueda mediante barra o perfiles de artistas.
-> * **Filtros por género, fecha y precio**: refinamiento de resultados en el motor de búsqueda.
-> * **Recomendaciones**: sugerencias basadas en biblioteca, me gustas y hábitos de escucha.
-> * **Trending y contenido destacado**: mostrar canciones/álbumes populares según reproducciones y ventas.
+### Definition of Done (DoD)
 
+Una tarea está completada cuando:
+- ✅ Código implementado y revisado (PR aprobado)
+- ✅ Pruebas unitarias pasando
+- ✅ Documentación técnica actualizada (ADRs si aplica)
+- ✅ Desplegado en entorno de preproducción
+- ✅ Aceptado por el Product Owner
 
-**Interacción de usuarios**
+### Supuestos Técnicos
 
-> * **Características de la interacción social**: comentar, dar me gusta.
-> * **Valoraciones**: puntuación numérica, título, descripción, fecha, autor.
-> * **Notificaciones push**: informar sobre lanzamientos, descuentos o contenido exclusivo.
-> * **Gestión de perfiles de usuarios**: edición de datos personales, listas de reproducción, artistas seguidos, foto de perfil; en artistas: nombre artístico, banner, cuenta bancaria.
+#### Stack Tecnológico
+- **Frontend**: Flutter (Dart) para desarrollo multiplataforma (iOS + Android)
+- **Backend**: Node.js, Python o similar (API RESTful)
+- **Arquitectura**: Microservicios
+- **Base de datos**: Relacional para datos estructurados
+- **Almacenamiento**: Externo para archivos multimedia (audio/imágenes)
+- **Pagos**: Integración con pasarelas móviles (Apple Pay, Google Pay)
+- **CI/CD**: Codemagic, GitHub Actions o similar
+- **Gestión de estado**: Provider, Riverpod o Bloc
 
-**Gestión de artistas y contenido**
-> * **Gestión de canciones y álbumes**: crear, modificar, borrar.
-> * **Control de archivos multimedia**: imágenes de perfil, portadas, subida de audio.
-> * **Administración de géneros musicales**: alta de nuevos géneros por administradores.
-> * **Gestionar colaboraciones entre artistas**: TODO
+### Restricciones Técnicas
 
-**Compras y monetización**
+- ⏱️ **Tiempo**: 1 mes de desarrollo
+- 👥 **Equipo**: 4 personas con roles definidos
+- 🕐 **Horario**: 20:00-22:00h (1.5-2h diarias)
+- 🎵 **Formatos de audio**: .mp3, .wav, .flac, .midi
+- 📱 **Plataformas**: iOS 13+ y Android 9+
+- ☁️ **Infraestructura**: Sin servidor propio (AWS, Firebase, etc.)
 
-> * **Compra de canciones y álbumes**: mediante pasarelas de pago.
-> * **Integración de mercancías**: venta de productos físicos (CDs, vinilos, camisetas).
+### Supuestos de Negocio
 
-**Gestión de compras**
+- 🎓 El proyecto es académico, no comercial (por ahora)
+- 💳 No se implementará sistema de pagos real (solo simulación)
+- 📜 No se requiere cumplimiento legal completo (GDPR simplificado)
+- 📦 El merchandising físico será representativo, sin logística real
 
-> * Órdenes de compra (fecha, estado, pago, tracking).
-> * Detalles de pedido (cantidad, formato, precio).
-> * Direcciones de envío.
-> * Estados de pago (confirmación).
+---
 
-**Analítica**
+## 6. Requisitos
 
-> * **Análisis para artistas**: estadísticas de escucha, ventas, interacciones (likes, comentarios).
-> * **Estadísticas de artista**: copias vendidas, lanzamientos, formatos más vendidos, distribución de ventas.
-> * **Métricas de usuario**: patrones de escucha, géneros favoritos, frecuencia de compra.
-> * **Datos agregados**: tendencias generales, rankings de popularidad.
+### 6.1 Requisitos Funcionales por Rol
 
-### Requisitos no funcionales
+#### RF-INV: Requisitos para Invitados
 
-> * **Rendimiento**: el sistema debe permitir la transmisión de música sin interrupciones.
-> * **Escalabilidad**: soportar un alto número de usuarios concurrentes y catálogos grandes.
-> * **Seguridad**: cifrado de datos personales y financieros, cumplimiento con normas (ej. PCI-DSS para pagos).
-> * **Usabilidad**: interfaz intuitiva y fácil de usar en diferentes dispositivos.
-> * **Accesibilidad**: cumplir estándares de accesibilidad web (ej. WCAG).
-> * **Disponibilidad**: sistema online 24/7 con mínima caída.
-> * **Compatibilidad**: acceso desde web, móvil (iOS/Android).
-> * **Mantenibilidad**: arquitectura modular que permita agregar nuevas funciones sin afectar a las existentes.
-> * **Privacidad**: protección de datos de usuarios según normativas (ej. GDPR/LOPD).
+##### RF-INV-01: Visualizar contenido limitado
+**Necesidad**: Los invitados necesitan probar la plataforma antes de registrarse
 
-## Relaciones entre requisitos.
-### Flujo de Publicación de Contenido
-**Proceso**
-> * El artista envía metadata de la canción/álbum junto con archivos multimedia
-> * El componente de autenticación valida la identidad y permisos del artista
-> * El componente de gestión de contenidos procesa y almacena la información
-> * Se actualiza el índice de búsqueda para incluir el nuevo contenido
-> * El sistema de estadísticas registra el nuevo lanzamiento
-> * Se notifica a los seguidores del artista sobre el nuevo contenido
+**Historia de usuario**: Como invitado, quiero poder ver canciones y álbumes destacados en la pantalla de inicio para conocer el contenido disponible
 
-**Datos intercambiados**
-> * Metadata musical (título, descripción, géneros, colaboradores)
-> * Archivos binarios (audio, imágenes)
-> * Información de precios por formato
-> * Identificadores de usuario y sesión
-### Flujo de Compra
-**Proceso**
-> * El usuario selecciona productos y formatos en el frontend
-> * El carrito se sincroniza con el componente de comercio electrónico
-> * Se inicia el proceso de pago con validación de datos
-> * Una vez confirmado el pago, se crea la orden en el sistema
-> * Se actualiza la biblioteca del usuario con los productos adquiridos
-> * Se genera confirmación y se prepara el envío (si aplica)
+**Criterios de aceptación**:
+- Mostrar top 10 canciones trending
+- Mostrar últimos lanzamientos
+- Mostrar listado de géneros
+- Navegación fluida entre pantallas
 
-**Datos intercambiados**
-> * Información de productos y precios
-> * Datos de pago y facturación
-> * Direcciones de envío
-> * Estados de orden y seguimiento
-> * Confirmaciones de transacción
-### Flujo de Descubrimiento
-**Proceso**
-> * El usuario realiza una búsqueda o solicita recomendaciones
-> * El motor de búsqueda consulta los índices y aplica filtros
-> * El sistema de recomendaciones analiza el historial del usuario
-> * Se combinan resultados de búsqueda con sugerencias personalizadas
-> * Se ordenan los resultados por relevancia y popularidad
-> * Se presenta el contenido al usuario con metadata enriquecida
+##### RF-INV-02: Reproducción limitada
+**Necesidad**: Permitir preview sin dar acceso completo
 
-**Datos intercambiados**
-> * Términos de búsqueda y filtros aplicados
-> * Historial de comportamiento del usuario
-> * Métricas de popularidad y tendencias
-> * Resultados ordenados y paginados
-> * Metadata de productos y artistas
-### Flujo de Valoraciones
-**Proceso**
-> * El usuario envía una valoración para un producto específico
-> * Se valida que el usuario haya adquirido el producto en el formato correspondiente
-> * La valoración se almacena y se asocia al producto
-> * Se actualiza la puntuación promedio del producto
-> * Las estadísticas del artista se actualizan con la nueva valoración
-> * La valoración influye en el sistema de recomendaciones
+**Historia de usuario**: Como invitado, quiero poder reproducir 10 segundos de una canción para decidir si me interesa
 
-**Datos intercambiados**
-> * Puntuaciones numéricas y comentarios textuales
-> * Identificadores de usuario y producto
-> * Formato específico valorado
-> * Historial de compras para validación
-> * Métricas actualizadas de productos
+**Criterios de aceptación**:
+- Reproducción limitada a 10 segundos
+- Mensaje indicando limitación
+- Opción de registro visible
+- Reproductor nativo integrado
 
+##### RF-INV-03: Búsqueda básica
+**Necesidad**: Encontrar contenido específico
 
-## Tener en cuenta la granularidad de los requisitos.
-Es fundamental definir los requisitos con un nivel de detalle adecuado que permita su correcta comprensión, implementación y verificación. Cada requisito debe ser claro, medible y alcanzable, evitando tanto formulaciones demasiado generales que dificulten su validación, como descripciones excesivamente técnicas que limiten la flexibilidad del desarrollo.
+**Historia de usuario**: Como invitado, quiero buscar canciones, álbumes y artistas para encontrar contenido que me interese
 
-La granularidad debe ser coherente entre los distintos tipos de requisitos —funcionales, no funcionales y de proceso—, de modo que todos puedan descomponerse fácilmente en historias de usuario o tareas dentro del marco de trabajo Scrum. Esto garantiza una mejor trazabilidad, facilita la planificación y estimación de esfuerzo, y mejora la calidad global del producto.
+**Criterios de aceptación**:
+- Barra de búsqueda funcional
+- Resultados muestran: canciones, álbumes, artistas
+- Máximo 15 resultados por categoría
 
-Asimismo, se recomienda revisar periódicamente la redacción de los requisitos durante las reuniones de Refinement para asegurar que el nivel de granularidad se mantiene consistente con la evolución del proyecto.
+##### RF-INV-04: Registro de usuario
+**Necesidad**: Convertir invitados en miembros
 
-## Cálculo del esfuerzo del equipo.
+**Historia de usuario**: Como invitado, quiero registrarme en la plataforma para acceder a funcionalidades completas
 
+**Criterios de aceptación**:
+- Formulario con: email, contraseña, nombre, fecha nacimiento
+- Validación de email único
+- Opción de registro como Miembro o Artista
+- Confirmación de registro por email (simulado)
 
-## Priorización de los requisitos. 
+##### RF-INV-05: Inicio de sesión
+**Necesidad**: Acceder a cuenta existente
 
+**Historia de usuario**: Como invitado con cuenta, quiero iniciar sesión para acceder a mi perfil
 
-## Estimación de los requisitos.
+**Criterios de aceptación**:
+- Formulario con email y contraseña
+- Validación de credenciales
+- Redirección según rol (Miembro/Artista/Admin)
+- Mensaje de error si credenciales incorrectas
 
+---
 
-## Estimación del proyecto.
+#### RF-MIE: Requisitos para Miembros
 
+##### RF-MIE-01: Reproducción completa
+**Necesidad**: Acceder a música comprada
 
-## Definición de la planificación, adaptada al proceso de desarrollo a seguir.
+**Historia de usuario**: Como miembro, quiero reproducir canciones completas que he comprado para disfrutar de la música
 
+**Criterios de aceptación**:
+- Reproducción completa sin límites
+- Controles: play, pause, siguiente, anterior
+- Barra de progreso funcional
+- Control de volumen
+- Reproducción en background (música sigue cuando app en segundo plano)
 
-## Cálculo del coste del proyecto.
+##### RF-MIE-02: Gestión de biblioteca
+**Necesidad**: Organizar música comprada
+
+**Historia de usuario**: Como miembro, quiero ver mi biblioteca personal para acceder rápidamente a mi música comprada
+
+**Criterios de aceptación**:
+- Vista de canciones compradas
+- Vista de álbumes comprados
+- Filtros por: género, artista, fecha de compra
+- Ordenación por: título, artista, fecha
+
+##### RF-MIE-03: Crear listas de reproducción
+**Necesidad**: Organizar música según preferencias
+
+**Historia de usuario**: Como miembro, quiero crear listas de reproducción personalizadas para organizar mi música por mood o ocasión
+
+**Criterios de aceptación**:
+- Crear lista con nombre
+- Añadir/eliminar canciones de la lista
+- Editar nombre de lista
+- Eliminar lista
+- Ver todas mis listas
+
+##### RF-MIE-04: Valorar contenido
+**Necesidad**: Expresar opinión sobre música
+
+**Historia de usuario**: Como miembro, quiero valorar canciones y álbumes que he comprado para ayudar a otros usuarios
+
+**Criterios de aceptación**:
+- Puntuación de 1-5 estrellas
+- Comentario opcional (max 500 caracteres)
+- Solo si ha comprado el contenido
+- Editar/eliminar propia valoración
+
+##### RF-MIE-05: Búsqueda avanzada
+**Necesidad**: Encontrar contenido específico
+
+**Historia de usuario**: Como miembro, quiero buscar contenido con filtros avanzados para encontrar exactamente lo que busco
+
+**Criterios de aceptación**:
+- Filtros: género, precio, fecha lanzamiento
+- Ordenación: popularidad, precio, fecha
+- Resultados ilimitados con paginación
+
+##### RF-MIE-06: Comprar contenido
+**Necesidad**: Adquirir licencias de música
+
+**Historia de usuario**: Como miembro, quiero comprar canciones o álbumes para poder escucharlos y descargarlos
+
+**Criterios de aceptación**:
+- Añadir al carrito
+- Ver carrito con resumen
+- Proceso de pago (simulado)
+- Confirmación de compra
+- Contenido disponible inmediatamente en biblioteca
+
+##### RF-MIE-07: Descargar contenido
+**Necesidad**: Descargar música comprada
+
+**Historia de usuario**: Como miembro, quiero descargar canciones y álbumes comprados
+
+**Criterios de aceptación**:
+- Botón de descarga visible solo en contenido comprado
+- Descarga en formato original
+- Registro de descargas realizadas
+
+##### RF-MIE-08: Gestionar perfil
+**Necesidad**: Actualizar información personal
+
+**Historia de usuario**: Como miembro, quiero editar mi perfil para mantener mi información actualizada
+
+**Criterios de aceptación**:
+- Editar: nombre, apellidos, username, email, fecha nacimiento
+- Cambiar foto de perfil
+- Cambiar contraseña
+- Ver historial de compras
+- Lista de artistas seguidos
+
+##### RF-MIE-09: Recibir recomendaciones
+**Necesidad**: Descubrir nueva música
+
+**Historia de usuario**: Como miembro, quiero recibir recomendaciones personalizadas basadas en mis gustos para descubrir nueva música
+
+**Criterios de aceptación**:
+- Analizar biblioteca y valoraciones del usuario
+- Sugerir canciones/álbumes similares
+- Sugerir nuevos artistas relacionados
+- Actualizar recomendaciones semanalmente
+
+##### RF-MIE-10: Seguir artistas
+**Necesidad**: Añadir artistas favoritos
+
+**Historia de usuario**: Como miembro, quiero seguir a mis artistas favoritos
+
+**Criterios de aceptación**:
+- Botón "Seguir" en perfil de artista
+- Ver lista de artistas seguidos en mi perfil
+- Dejar de seguir
+
+---
+
+#### RF-ART: Requisitos para Artistas
+
+##### RF-ART-01: Gestión de perfil artístico
+**Necesidad**: Presentarse profesionalmente
+
+**Historia de usuario**: Como artista, quiero gestionar mi perfil artístico para presentar mi identidad musical al público
+
+**Criterios de aceptación**:
+- Editar: nombre artístico, username artístico, biografía
+- Subir foto de perfil y banner
+- Añadir enlaces a redes sociales
+- Ver número de seguidores
+- Configurar cuenta bancaria (simulado)
+
+##### RF-ART-02: Subir canciones
+**Necesidad**: Publicar contenido musical
+
+**Historia de usuario**: Como artista, quiero subir canciones a la plataforma para venderlas a usuarios
+
+**Criterios de aceptación**:
+- Formulario: título, descripción, género(s), fecha lanzamiento, precio
+- Seleccionar archivo audio desde almacenamiento del dispositivo (.mp3, .wav, .flac, .midi)
+- Subir portada (imagen) desde galería o cámara
+- Especificar álbum al que pertenece (opcional)
+- Añadir colaboradores
+- Vista previa antes de publicar
+- Barra de progreso durante subida
+
+##### RF-ART-03: Subir álbumes
+**Necesidad**: Agrupar canciones
+
+**Historia de usuario**: Como artista, quiero crear álbumes para agrupar mis canciones y venderlas como colección
+
+**Criterios de aceptación**:
+- Formulario: título, descripción, género(s), año, precio total
+- Seleccionar canciones existentes o subir nuevas
+- Subir portada del álbum
+- Definir orden de canciones
+- Añadir colaboradores al álbum
+
+##### RF-ART-04: Gestionar contenido publicado
+**Necesidad**: Mantener catálogo actualizado
+
+**Historia de usuario**: Como artista, quiero editar o eliminar mis canciones y álbumes para mantener mi catálogo actualizado
+
+**Criterios de aceptación**:
+- Ver lista de todo mi contenido
+- Editar metadata de canciones/álbumes
+- Cambiar precio
+- Ocultar/mostrar contenido
+- Eliminar contenido (solo si no tiene ventas)
+- Historial de modificaciones
+
+##### RF-ART-05: Ver estadísticas
+**Necesidad**: Analizar rendimiento
+
+**Historia de usuario**: Como artista, quiero ver estadísticas de mi música para entender qué contenido funciona mejor
+
+**Criterios de aceptación**:
+- Dashboard con:
+  - Número de reproducciones por canción
+  - Ventas totales y por ítem
+  - Valoraciones promedio
+  - Comentarios recientes
+  - Evolución temporal (gráficos)
+  - Número de seguidores nuevos
+- Filtros por: canción, álbum, rango de fechas
+- Exportar datos a CSV
+
+##### RF-ART-06: Gestionar colaboraciones
+**Necesidad**: Trabajar con otros artistas
+
+**Historia de usuario**: Como artista, quiero añadir colaboradores a mis canciones y álbumes para dar crédito y compartir ganancias
+
+**Criterios de aceptación**:
+- Añadir artistas colaboradores por username
+- Especificar rol: feat., productor, compositor
+- Definir porcentaje de ganancias
+- Los colaboradores deben aceptar
+- Ver historial de colaboraciones
+
+##### RF-ART-07: Acceso a Studio
+**Necesidad**: Centralizar gestión artística
+
+**Historia de usuario**: Como artista, quiero acceder a una vista Studio específica para gestionar todo mi contenido desde un solo lugar
+
+**Criterios de aceptación**:
+- Menú de navegación con enlace "Studio"
+- Dashboard con resumen de:
+  - Contenido publicado
+  - Estadísticas recientes
+  - Notificaciones relevantes
+- Acceso rápido a: subir contenido, ver estadísticas, gestionar perfil
+
+---
+
+#### RF-ADM: Requisitos para Administradores
+
+##### RF-ADM-01: Gestionar géneros musicales
+**Necesidad**: Mantener catálogo de géneros actualizado
+
+**Historia de usuario**: Como administrador, quiero agregar, editar o eliminar géneros musicales para mantener la clasificación de contenido organizada
+
+**Criterios de aceptación**:
+- Crear nuevo género con nombre único
+- Editar nombre de género existente
+- Eliminar género (solo si no tiene contenido asociado)
+- Ver lista completa de géneros
+
+##### RF-ADM-02: Moderar contenido
+**Necesidad**: Controlar calidad y legalidad del contenido
+
+**Historia de usuario**: Como administrador, quiero revisar y moderar contenido subido para asegurar calidad y cumplimiento de políticas
+
+**Criterios de aceptación**:
+- Ver contenido pendiente de aprobación
+- Aprobar/rechazar canciones y álbumes
+- Ocultar contenido inapropiado
+- Eliminar contenido que viole políticas
+- Notificar a artista sobre moderación
+
+##### RF-ADM-03: Gestionar usuarios
+**Necesidad**: Administrar cuentas de usuarios
+
+**Historia de usuario**: Como administrador, quiero gestionar cuentas de usuarios para resolver problemas y aplicar políticas
+
+**Criterios de aceptación**:
+- Ver lista de todos los usuarios
+- Filtrar por: rol, fecha registro, estado
+- Suspender/activar cuentas
+- Ver actividad reciente de usuario
+- Eliminar cuenta de usuario (si no cumple normas éticas)
+
+##### RF-ADM-04: Ver métricas globales
+**Necesidad**: Analizar rendimiento de la plataforma
+
+**Historia de usuario**: Como administrador, quiero ver métricas globales de la plataforma para tomar decisiones estratégicas
+
+**Criterios de aceptación**:
+- Dashboard con:
+  - Usuarios registrados (total y nuevos)
+  - Contenido publicado (canciones/álbumes)
+  - Ventas totales y tendencias
+  - Canciones más populares (trending)
+  - Artistas más exitosos
+  - Géneros más populares
+- Filtros por rango de fechas
+- Gráficos de evolución temporal
+
+##### RF-ADM-05: Gestionar contenido destacado
+**Necesidad**: Curar experiencia de inicio
+
+**Historia de usuario**: Como administrador, quiero seleccionar contenido destacado para la página de inicio para mejorar la experiencia de usuarios nuevos
+
+**Criterios de aceptación**:
+- Seleccionar canciones/álbumes para sección destacados
+- Ordenar elementos destacados
+- Establecer fechas de inicio/fin de destacado
+- Vista previa de página de inicio
+
+---
+
+### 6.2 Requisitos Funcionales Transversales
+
+#### RF-TRA-01: Motor de búsqueda
+**Necesidad**: Sistema centralizado de búsqueda
+
+**Historia de usuario**: Como usuario de cualquier tipo, quiero buscar contenido en la plataforma de forma rápida y precisa
+
+**Criterios de aceptación**:
+- Búsqueda por: título canción, título álbum, nombre artista, género
+- Resultados categorizados (canciones, álbumes, artistas)
+- Búsqueda con autocompletado
+- Resultados ordenados por relevancia
+
+#### RF-TRA-02: Sistema de notificaciones
+**Necesidad**: Mantener usuarios informados
+
+**Historia de usuario**: Como usuario, quiero recibir notificaciones sobre eventos relevantes
+
+**Criterios de aceptación**:
+- Notificaciones push en la aplicación
+- Tipos de notificaciones:
+  - Nuevo lanzamiento de artista seguido
+  - Confirmación de compra
+
+#### RF-TRA-03: Sistema de carrito de compra
+**Necesidad**: Gestionar compras múltiples
+
+**Historia de usuario**: Como miembro, quiero añadir múltiples productos a un carrito para comprarlos en una sola transacción
+
+**Criterios de aceptación**:
+- Añadir canciones/álbumes al carrito
+- Ver resumen del carrito
+- Eliminar ítems del carrito
+- Calcular precio total
+- Persistir carrito entre sesiones
+- Proceder al pago
+
+#### RF-TRA-04: Sistema de pagos
+**Necesidad**: Procesar transacciones
+
+**Historia de usuario**: Como miembro, quiero completar compras de forma segura
+
+**Criterios de aceptación**:
+- Integración con pasarela de pago (simulada)
+- Métodos: tarjeta de crédito, Stripe (simulados)
+- Confirmación de pago
+- Generación de recibo/factura
+- Historial de pagos en perfil
+- Manejo de errores de pago
+
+#### RF-TRA-05: Gestión de archivos multimedia
+**Necesidad**: Almacenar y servir contenido
+
+**Historia de usuario**: Como sistema, necesito gestionar archivos de audio e imágenes de forma eficiente
+
+**Criterios de aceptación**:
+- Subida de archivos de audio: .mp3, .wav, .flac, .midi
+- Subida de imágenes: .jpg, .png, .webp
+- Validación de formato y tamaño
+- Almacenamiento en servicio externo (S3, Cloudinary, etc.)
+- Streaming de audio eficiente
+- Compresión de imágenes automática
+
+---
+
+### 6.3 Requisitos No Funcionales
+
+#### RNF-01: Rendimiento
+- Tiempo de carga de pantalla principal: < 2 segundos
+- Tiempo de respuesta de búsqueda: < 1 segundo
+- Inicio de reproducción de audio: < 1.5 segundos
+
+#### RNF-02: Seguridad
+- Contraseñas hasheadas (bcrypt o similar)
+- Autenticación mediante JWT o tokens seguros
+- Comunicación cifrada (HTTPS/TLS)
+- Validación de entrada en todos los formularios
+- Permisos de app apropiados (almacenamiento, micrófono si aplica)
+
+#### RNF-03: Usabilidad
+- Interfaz nativa adaptada a Material Design (Android) y Cupertino UI (iOS)
+- Navegación intuitiva con máximo 3 taps para funciones principales
+- Mensajes de error claros y accionables
+- Feedback visual (loaders, animaciones) en todas las acciones
+- Soporte para modo oscuro/claro
+
+#### RNF-04: Escalabilidad
+- Arquitectura de microservicios desacoplados en backend
+- Base de datos optimizada con índices apropiados
+- Paginación en listas largas
+- Lazy loading de imágenes
+
+#### RNF-05: Mantenibilidad
+- Código Flutter bien estructurado (Clean Architecture o similar)
+- Documentación de widgets y clases principales
+- README con instrucciones de build y deployment
+- Cobertura de pruebas mínima del 70%
+
+#### RNF-06: Compatibilidad
+- **iOS**: 13.0 o superior (iPhone 6s en adelante)
+- **Android**: 9.0 (API 28) o superior
+- **Orientación**: Soporte vertical (portrait) principalmente
+
+#### RNF-07: Disponibilidad
+- Backend uptime objetivo: 95%
+- Estrategia de backup diaria del backend
+- Plan de recuperación ante desastres
+
+---
+
+## 7. Granularidad de Requisitos
+
+### 7.1 Criterios de División
+
+Una historia debe dividirse si:
+- ⚠️ Estimación > 16 horas para un desarrollador
+- ⚠️ Involucra más de 2 microservicios
+- ⚠️ Tiene dependencias externas complejas
+- ⚠️ Requiere investigación técnica
+
+### 7.2 Descomposición de Historias en Tareas
+
+**Ejemplo: RF-ART-02 (Subir canciones)**
+
+Esta historia es demasiado grande para un sprint. Se descompone en:
+
+#### Subtarea 1: Backend - Endpoint de subida
+- Crear endpoint POST /api/songs
+- Validar formato de archivo
+- Almacenar archivo en servicio cloud
+- Guardar metadata en base de datos
+- **Estimación**: 8 horas
+
+#### Subtarea 2: Frontend - Formulario de subida
+- Crear componente de formulario
+- Validación de campos
+- Preview de portada
+- Manejo de progreso de subida
+- **Estimación**: 6 horas
+
+#### Subtarea 3: Integración multimedia
+- Integrar con servicio de almacenamiento
+- Generar URLs firmadas
+- Implementar retry en caso de fallo
+- **Estimación**: 5 horas
+
+#### Subtarea 4: Testing
+- Pruebas unitarias del endpoint
+- Pruebas de integración
+- Pruebas E2E del flujo completo
+- **Estimación**: 4 horas
+
+**Total**: 23 horas → Puede completarse en 1 sprint con 2 desarrolladores
+
+---
+
+## 8. Relaciones entre Requisitos
+
+### 8.1 Matriz de Dependencias
+
+```
+RF-INV-04 (Registro) ← BASE
+└─→ RF-INV-05 (Login)
+    ├─→ RF-MIE-01 a RF-MIE-10 (Todas funciones de Miembro)
+    ├─→ RF-ART-01 a RF-ART-07 (Todas funciones de Artista)
+    └─→ RF-ADM-01 a RF-ADM-05 (Todas funciones de Admin)
+
+RF-MIE-06 (Comprar) ← CRÍTICO
+├─→ RF-MIE-01 (Reproducción completa)
+├─→ RF-MIE-02 (Biblioteca)
+├─→ RF-MIE-04 (Valoraciones)
+├─→ RF-MIE-07 (Descargas)
+└─→ RF-TRA-03 (Carrito) → RF-TRA-04 (Pagos)
+
+RF-ART-02 (Subir canciones) ← CRÍTICO
+├─→ RF-ART-03 (Álbumes)
+├─→ RF-ART-04 (Gestionar contenido)
+├─→ RF-ART-05 (Estadísticas)
+├─→ RF-TRA-05 (Gestión multimedia)
+└─→ RF-INV-01 (Visualización para invitados)
+
+RF-TRA-01 (Búsqueda) ← TRANSVERSAL
+├─→ RF-INV-03 (Búsqueda básica)
+└─→ RF-MIE-05 (Búsqueda avanzada)
+```
+
+---
+
+## 9. Cálculo de la Capacidad del Equipo
+
+### 9.1 Capacidad Individual
+
+**Horario laboral**: Variable según dedicación individual  
+**Días laborables**: Lunes a Viernes = 5 días/semana
+
+### Distribución de Tiempo por Miembro
+
+| Miembro | Rol | Horas/día | Otros proyectos | Tiempo personal | Actividades Scrum | Horas-esfuerzo disponibles |
+|---------|-----|-----------|-----------------|-----------------|-------------------|---------------------------|
+| **Manahen** | DevOps / QA | 5h | 1h | 1h | 1h | **2h** |
+| **Adrián** | Product Owner | 5.5h | 1.5h | 1h | 1h | **2h** |
+| **Rubén** | Scrum Master | 3h | 0.5h | 0h | 0.5h | **2h** |
+| **Eduardo** | Tech Lead | 5h | 1h | 1h | 1h | **2h** |
+| **TOTAL/Día** | — | **18.5h** | **4h** | **3h** | **3.5h** | **8h** |
+
+### Capacidad por Sprint (1 semana)
+
+- **Días laborables**: 5 días
+- **Horas-esfuerzo totales por sprint**: 8h/día × 5 días = **40 horas**
+- **Horas-esfuerzo por desarrollador/sprint**: 10 horas
+
+---
+
+## Información Adicional
+
+### Enlaces Útiles
+- [Repositorio del Proyecto](#)
+- [Tablero Scrum](#)
+- [Documentación Técnica](#)
+
+### Glosario
+- **DoR**: Definition of Ready
+- **DoD**: Definition of Done
+- **WIP**: Work In Progress
+- **CI/CD**: Continuous Integration/Continuous Deployment
+- **ADR**: Architecture Decision Record
+
+---
+
+_Última actualización: Octubre 2025_
