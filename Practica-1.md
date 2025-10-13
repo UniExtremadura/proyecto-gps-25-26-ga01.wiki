@@ -744,4 +744,144 @@ RF-TRA-01 (Búsqueda) ← TRANSVERSAL
 
 ---
 
-_Última actualización: Octubre 2025_
+## 10. PRIORIZACIÓN DE REQUISITOS
+
+| ID         | Requisito                       | Tipo         | Prioridad (0–10) | Estimación (horas) | Sprint |
+|------------|---------------------------------|-------------|-----------------|------------------|--------|
+| RF-INV-04  | Registro de usuario             | Funcional    | 10              | 10               | 1      |
+| RF-INV-05  | Inicio de sesión                | Funcional    | 10              | 4                | 1      |
+| RF-TRA-01  | Motor de búsqueda               | Funcional    | 9               | 8                | 1      |
+| RF-INV-01  | Visualizar contenido limitado   | Funcional    | 9               | 8                | 1      |
+| RF-ART-01  | Gestión de perfil artístico     | Funcional    | 9               | 8                | 2      |
+| RF-ART-02  | Subir canciones                 | Funcional    | 9               | 12               | 2      |
+| RF-TRA-04  | Sistema de pagos                | Funcional    | 9               | 10               | 2      |
+| RF-ADM-01  | Gestionar géneros musicales     | Funcional    | 8               | 6                | 1      |
+| RF-TRA-05  | Gestión de archivos multimedia  | Funcional    | 8               | 8                | 1      |
+| RNF-02     | Seguridad                       | No funcional | 8               | 6                | 1      |
+| RF-INV-02  | Reproducción limitada           | Funcional    | 8               | 6                | 2      |
+| RF-MIE-06  | Comprar contenido               | Funcional    | 8               | 8                | 2      |
+| RF-MIE-01  | Reproducción completa           | Funcional    | 8               | 4                | 2      |
+| RNF-01     | Rendimiento                     | No funcional | 7               | 4                | 1      |
+| RF-TRA-03  | Sistema de carrito de compra    | Funcional    | 7               | 8                | 2      |
+| RF-MIE-02  | Gestión de biblioteca           | Funcional    | 7               | 6                | 3      |
+| RF-ART-03  | Subir álbumes                   | Funcional    | 6               | 6                | 3      |
+| RF-MIE-03  | Crear listas de reproducción    | Funcional    | 6               | 6                | 3      |
+| RF-MIE-08  | Gestionar perfil                | Funcional    | 5               | 6                | 3      |
+| RF-MIE-07  | Descargar contenido             | Funcional    | 5               | 6                | 3      |
+| RF-ART-04  | Gestionar contenido publicado   | Funcional    | 5               | 6                | 3      |
+| RF-ART-05  | Ver estadísticas                | Funcional    | 5               | 6                | 3      |
+| RNF-03     | Usabilidad                      | No funcional | 5               | 3                | 3      |
+| RF-MIE-04  | Valorar contenido               | Funcional    | 4               | 4                | 3      |
+| RF-MIE-05  | Búsqueda avanzada               | Funcional    | 4               | 4                | 3      |
+| RF-TRA-02  | Sistema de notificaciones       | Funcional    | 4               | 4                | 3      |
+| RNF-04     | Escalabilidad                   | No funcional | 4               | 3                | 3      |
+| RNF-05     | Mantenibilidad                  | No funcional | 4               | 3                | 3      |
+| RNF-06     | Compatibilidad                  | No funcional | 4               | 3                | 3      |
+| RNF-07     | Disponibilidad                  | No funcional | 4               | 3                | 3      |
+| RF-ADM-02  | Modera contenido                | Funcional    | 3               | 2                | 3      |
+| RF-ADM-03  | Gestionar usuarios              | Funcional    | 3               | 2                | 3      |
+| RF-MIE-10  | Seguir artistas                 | Funcional    | 3               | 3                | 3      |
+| RF-ART-07  | Acceso a Studio                 | Funcional    | 3               | 3                | 3      |
+| RF-MIE-09  | Recibir recomendaciones         | Funcional    | 2               | 2                | 3      |
+| RF-ART-06  | Gestionar colaboraciones        | Funcional    | 2               | 2                | 3      |
+| RF-ADM-04  | Ver métricas globales           | Funcional    | 2               | 2                | 3      |
+| RF-ADM-05  | Gestionar contenido destacado   | Funcional    | 2               | 2                | 3      |
+
+---
+
+## 11. ESTIMACIÓN DEL PROYECTO
+
+### 11.1. Número y duración de los sprints
+Se realizarán tres Sprints, cada uno con una duración de 1 semana.  
+
+**Esfuerzo Total:**  
+- Desarrollo puro: 120 horas  
+- Reuniones y ceremonias: 10,5 horas  
+- Bugs y correcciones: 30 horas  
+- **Total:** 160,5 horas  
+
+### 11.2. Requisitos x Sprints
+- En el 1º Sprint se realizarán un total de x Requisitos.  
+- En el 2º Sprint se realizarán x Requisitos.  
+- En el 3º Sprint se realizarán x Requisitos.  
+
+### 11.3. Viabilidad Inicial
+El proyecto se considerará exitoso si cumple:  
+
+**Métricas Técnicas**  
+- Cobertura de pruebas: Mínimo 70% en componentes críticos (unit tests + widget tests)  
+- Tiempo de carga: < 5 segundos para pantalla principal  
+- Tiempo de build: < 4 minutos en CI/CD  
+- Disponibilidad del backend: 90% uptime  
+- Bugs críticos: 0 en producción al finalizar el proyecto  
+
+**Métricas Funcionales**  
+- Funcionalidades core implementadas: 100% de las historias de usuario críticas  
+- Roles de usuario: 4 roles funcionando (Invitado, Miembro, Artista, Administrador)  
+- Flujos completos: Mínimo 3 flujos end-to-end operativos:  
+  - Registro → Login → Compra → Añadir a biblioteca → Reproducción  
+  - Artista → Subir canción → Ver estadísticas  
+  - Usuario → Biblioteca → Crear Lista de Reproducción →Seleccionar Canciones → Reproducción  
+
+**Métricas de Proceso**  
+- Velocidad del equipo: Estabilizada a partir del Sprint 2  
+- Cumplimiento de sprints: 80% de las historias completadas según compromiso  
+
+---
+
+## 12. DEFINICIÓN DE LA PLANIFICACIÓN
+
+---
+
+## 13. CÁLCULO DEL COSTE DEL PROYECTO
+
+### 13.1 Costes de Personal
+Tarifa por hora según rol:  
+- Tech Lead: 25 €/h  
+- DevOps/QA: 25 €/h  
+- Scrum Master: 25 €/h  
+- Product Owner: 25 €/h  
+
+*Cálculo:*
+
+| Rol            | Coste/h | Horas estimadas | Total (€) |
+|----------------|---------|----------------|-----------|
+| Product Owner  | 25 €/h  | 30h            | 750 €     |
+| Tech Lead      | 25 €/h  | 30h            | 750 €     |
+| DevOps/QA      | 25 €/h  | 30h            | 750 €     |
+| Scrum Master   | 25 €/h  | 30h            | 750 €     |
+| **Total estimado** | —     | 120h          | 3,000 €   |
+
+### 13.2 Costes de Infraestructura
+Servicios externos (estimados para 3 meses):
+
+| Servicio                 | Proveedor               | Coste Mensual |
+|--------------------------|------------------------|---------------|
+| Backend API Hosting      | Heroku/Railway          | 0€ (tier gratuito) |
+| Base de datos PostgreSQL | Heroku/Supabase         | 0€ (tier gratuito) |
+| Almacenamiento           | Firebase Storage / AWS S3 | 10€ |
+| Push Notifications       | Firebase Cloud Messaging | 0€ |
+| CI/CD para Flutter       | Codemagic (tier gratuito)| 0€ |
+
+**TOTAL INFRAESTRUCTURA:** 10 €
+
+### 13.3 Costes de Herramientas
+
+| Herramienta   | Coste | Notas                  |
+|---------------|-------|------------------------|
+| GitHub        | 0€    | Plan estudiante/gratuito |
+| VS Code       | 0€    | Gratuito               |
+| Figma         | 0€    | Plan gratuito          |
+| Trello/Jira   | 0€    | Plan gratuito          |
+| WhatsApp      | 0€    | Gratuito               |
+
+**TOTAL HERRAMIENTAS:** 0 €
+
+### 13.4 Coste Total del Proyecto
+
+| Concepto       | Importe |
+|----------------|---------|
+| Personal       | 3,000 € |
+| Infraestructura| 10 €    |
+| Herramientas   | 0 €     |
+| **TOTAL**      | 3,010 € |
