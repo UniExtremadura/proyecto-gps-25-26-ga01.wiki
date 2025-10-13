@@ -750,46 +750,46 @@ RF-TRA-01 (Búsqueda) ← TRANSVERSAL
 
 ## 10. Priorización de Requisitos
 
-| ID         | Requisito                       | Tipo         | Prioridad (0–10) | Estimación (horas) | Sprint |
-|------------|---------------------------------|-------------|-----------------|------------------|--------|
-| RF-INV-04  | Registro de usuario             | Funcional    | 10              | 10               | 1      |
-| RF-INV-05  | Inicio de sesión                | Funcional    | 10              | 4                | 1      |
-| RF-TRA-01  | Motor de búsqueda               | Funcional    | 9               | 8                | 1      |
-| RF-INV-01  | Visualizar contenido limitado   | Funcional    | 9               | 8                | 1      |
-| RF-ART-01  | Gestión de perfil artístico     | Funcional    | 9               | 8                | 2      |
-| RF-ART-02  | Subir canciones                 | Funcional    | 9               | 12               | 2      |
-| RF-TRA-04  | Sistema de pagos                | Funcional    | 9               | 10               | 2      |
-| RF-ADM-01  | Gestionar géneros musicales     | Funcional    | 8               | 6                | 1      |
-| RF-TRA-05  | Gestión de archivos multimedia  | Funcional    | 8               | 8                | 1      |
-| RNF-02     | Seguridad                       | No funcional | 8               | 6                | 1      |
-| RF-INV-02  | Reproducción limitada           | Funcional    | 8               | 6                | 2      |
-| RF-MIE-06  | Comprar contenido               | Funcional    | 8               | 8                | 2      |
-| RF-MIE-01  | Reproducción completa           | Funcional    | 8               | 4                | 2      |
-| RNF-01     | Rendimiento                     | No funcional | 7               | 4                | 1      |
-| RF-TRA-03  | Sistema de carrito de compra    | Funcional    | 7               | 8                | 2      |
-| RF-MIE-02  | Gestión de biblioteca           | Funcional    | 7               | 6                | 3      |
-| RF-ART-03  | Subir álbumes                   | Funcional    | 6               | 6                | 3      |
-| RF-MIE-03  | Crear listas de reproducción    | Funcional    | 6               | 6                | 3      |
-| RF-MIE-08  | Gestionar perfil                | Funcional    | 5               | 6                | 3      |
-| RF-MIE-07  | Descargar contenido             | Funcional    | 5               | 6                | 3      |
-| RF-ART-04  | Gestionar contenido publicado   | Funcional    | 5               | 6                | 3      |
-| RF-ART-05  | Ver estadísticas                | Funcional    | 5               | 6                | 3      |
-| RNF-03     | Usabilidad                      | No funcional | 5               | 3                | 3      |
-| RF-MIE-04  | Valorar contenido               | Funcional    | 4               | 4                | 3      |
-| RF-MIE-05  | Búsqueda avanzada               | Funcional    | 4               | 4                | 3      |
-| RF-TRA-02  | Sistema de notificaciones       | Funcional    | 4               | 4                | 3      |
-| RNF-04     | Escalabilidad                   | No funcional | 4               | 3                | 3      |
-| RNF-05     | Mantenibilidad                  | No funcional | 4               | 3                | 3      |
-| RNF-06     | Compatibilidad                  | No funcional | 4               | 3                | 3      |
-| RNF-07     | Disponibilidad                  | No funcional | 4               | 3                | 3      |
-| RF-ADM-02  | Modera contenido                | Funcional    | 3               | 2                | 3      |
-| RF-ADM-03  | Gestionar usuarios              | Funcional    | 3               | 2                | 3      |
-| RF-MIE-10  | Seguir artistas                 | Funcional    | 3               | 3                | 3      |
-| RF-ART-07  | Acceso a Studio                 | Funcional    | 3               | 3                | 3      |
-| RF-MIE-09  | Recibir recomendaciones         | Funcional    | 2               | 2                | 3      |
-| RF-ART-06  | Gestionar colaboraciones        | Funcional    | 2               | 2                | 3      |
-| RF-ADM-04  | Ver métricas globales           | Funcional    | 2               | 2                | 3      |
-| RF-ADM-05  | Gestionar contenido destacado   | Funcional    | 2               | 2                | 3      |
+| ID           | Requisito                      | Tipo          | Prioridad (0–10) | Estimación (horas) | Sprint |
+|---------------|--------------------------------|----------------|------------------|--------------------|---------|
+| RF-INV-04     | Registro de usuario            | Funcional      | 10               | 10                 | 1       |
+| RF-INV-05     | Inicio de sesión               | Funcional      | 10               | 4                  | 1       |
+| RF-INV-01     | Visualizar contenido limitado  | Funcional      | 9                | 8                  | 1       |
+| RF-ADM-01     | Gestionar géneros musicales    | Funcional      | 8                | 6                  | 1       |
+| RF-MIE-08     | Gestionar perfil               | Funcional      | 8                | 6                  | 1       |
+| RF-TRA-05     | Gestión de archivos multimedia | Funcional      | 8                | 8                  | 1       |
+| RF-ART-02     | Subir canciones                | Funcional      | 9                | 6                  | 2       |
+| RF-TRA-04     | Sistema de pagos               | Funcional      | 9                | 5                  | 2       |
+| RF-ART-01     | Gestión de perfil artístico    | Funcional      | 8                | 5                  | 2       |
+| RF-INV-02     | Reproducción limitada          | Funcional      | 8                | 2                  | 2       |
+| RF-TRA-03     | Sistema de carrito de compra   | Funcional      | 8                | 4                  | 2       |
+| RF-MIE-06     | Comprar contenido              | Funcional      | 7                | 5                  | 2       |
+| RF-ART-03     | Subir álbumes                  | Funcional      | 7                | 6                  | 2       |
+| RF-MIE-04     | Valorar contenido              | Funcional      | 6                | 3                  | 2       |
+| RF-ART-07     | Acceso a Studio                | Funcional      | 6                | 3                  | 2       |
+| RF-TRA-01     | Motor de búsqueda              | Funcional      | 6                | 4                  | 2       |
+| RF-MIE-01     | Reproducción completa          | Funcional      | 8                | 2                  | 3       |
+| RF-MIE-02     | Gestión de biblioteca          | Funcional      | 6                | 6                  | 3       |
+| RF-MIE-03     | Crear listas de reproducción   | Funcional      | 6                | 6                  | 3       |
+| RF-MIE-10     | Seguir artistas                | Funcional      | 6                | 3                  | 3       |
+| RF-MIE-07     | Descargar contenido            | Funcional      | 5                | 6                  | 3       |
+| RF-ART-04     | Gestionar contenido publicado  | Funcional      | 5                | 4                  | 3       |
+| RF-ART-05     | Ver estadísticas               | Funcional      | 5                | 2                  | 3       |
+| RF-MIE-05     | Búsqueda avanzada              | Funcional      | 4                | 2                  | 3       |
+| RNF-02        | Seguridad                      | No funcional   | 4                | 3                  | 3       |
+| RNF-03        | Usabilidad                     | No funcional   | 4                | 2                  | 3       |
+| RNF-01        | Rendimiento                    | No funcional   | 4                | 1                  | 3       |
+| RNF-04        | Escalabilidad                  | No funcional   | 4                | 3                  | 3       |
+| RNF-05        | Mantenibilidad                 | No funcional   | 4                | 1                  | 3       |
+| RNF-06        | Compatibilidad                 | No funcional   | 4                | 2                  | 3       |
+| RNF-07        | Disponibilidad                 | No funcional   | 4                | 1                  | 3       |
+| RF-ADM-02     | Moderar contenido              | Funcional      | 3                | 2                  | 3       |
+| RF-ADM-03     | Gestionar usuarios             | Funcional      | 3                | 2                  | 3       |
+| RF-TRA-02     | Sistema de notificaciones      | Funcional      | 3                | 4                  | 3       |
+| RF-MIE-09     | Recibir recomendaciones        | Funcional      | 2                | 1                  | 3       |
+| RF-ART-06     | Gestionar colaboraciones       | Funcional      | 2                | 1                  | 3       |
+| RF-ADM-04     | Ver métricas globales          | Funcional      | 2                | 1                  | 3       |
+| RF-ADM-05     | Gestionar contenido destacado  | Funcional      | 2                | 2                  | 3       |
 
 ---
 
@@ -804,10 +804,10 @@ Se realizarán tres Sprints, cada uno con una duración de 1 semana.
 - Bugs y correcciones: 30 horas  
 - **Total:** 197 horas  
 
-### 11.2. Requisitos x Sprints
-- En el 1º Sprint se realizarán un total de x Requisitos.  
-- En el 2º Sprint se realizarán x Requisitos.  
-- En el 3º Sprint se realizarán x Requisitos.  
+### 11.2. 38 Requisitos entre 3 Sprints
+- En el 1º Sprint se realizarán un total de 6 Requisitos.  
+- En el 2º Sprint se realizarán 10 Requisitos.  
+- En el 3º Sprint se realizarán 22 Requisitos.  
 
 ### 11.3. Viabilidad Inicial
 El proyecto se considerará exitoso si cumple:  
