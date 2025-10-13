@@ -181,7 +181,7 @@ Una tarea está completada cuando:
 
 - **Tiempo**: 1 mes de desarrollo
 - **Equipo**: 4 personas con roles definidos
-- **Horario**: 20:00-22:00h (1.5-2h diarias)
+- **Horario**: 20:00-22:00h (2h diarias), fin de semana (horario flexible, máx. 5h)
 - **Formatos de audio**: .mp3, .wav, .flac, .midi
 - **Plataformas**: iOS 13+ y Android 9+
 - **Infraestructura**: Sin servidor propio (AWS, Firebase, etc.)
@@ -728,6 +728,7 @@ RF-TRA-01 (Búsqueda) ← TRANSVERSAL
 
 **Horario laboral**: Variable según dedicación individual  
 **Días laborables**: Lunes a Viernes = 5 días/semana
+**Fin de semana**: Se usará para modificación y terminar requisitos faltantes (se prevé un máx. de 4h por día). 
 
 ### Distribución de Tiempo por Miembro
 
@@ -798,10 +799,10 @@ RF-TRA-01 (Búsqueda) ← TRANSVERSAL
 Se realizarán tres Sprints, cada uno con una duración de 1 semana.  
 
 **Esfuerzo Total:**  
-- Desarrollo puro: 120 horas  
-- Reuniones y ceremonias: 10,5 horas  
+- Desarrollo puro: 160 horas  
+- Reuniones y ceremonias: 7 horas  
 - Bugs y correcciones: 30 horas  
-- **Total:** 160,5 horas  
+- **Total:** 197 horas  
 
 ### 11.2. Requisitos x Sprints
 - En el 1º Sprint se realizarán un total de x Requisitos.  
@@ -849,11 +850,11 @@ Tarifa por hora según rol:
 
 | Rol            | Coste/h | Horas estimadas | Total (€) |
 |----------------|---------|----------------|-----------|
-| Product Owner  | 25 €/h  | 30h            | 750 €     |
-| Tech Lead      | 25 €/h  | 30h            | 750 €     |
-| DevOps/QA      | 25 €/h  | 30h            | 750 €     |
-| Scrum Master   | 25 €/h  | 30h            | 750 €     |
-| **Total estimado** | —     | 120h          | 3,000 €   |
+| Product Owner  | 25 €/h  | 40h            | 1000 €     |
+| Tech Lead      | 25 €/h  | 40h            | 1000 €     |
+| DevOps/QA      | 25 €/h  | 40h            | 1000 €     |
+| Scrum Master   | 25 €/h  | 40h            | 1000 €     |
+| **Total estimado** | —     | 160h          | 4,000 €   |
 
 ### 13.2 Costes de Infraestructura
 Servicios externos (estimados para 3 meses):
@@ -884,7 +885,7 @@ Servicios externos (estimados para 3 meses):
 
 | Concepto       | Importe |
 |----------------|---------|
-| Personal       | 3,000 € |
+| Personal       | 4,000 € |
 | Infraestructura| 10 €    |
 | Herramientas   | 0 €     |
-| **TOTAL**      | 3,010 € |
+| **TOTAL**      | 4,010 € |
