@@ -10,7 +10,10 @@
 7. [Granularidad de Requisitos](#7-granularidad-de-requisitos)
 8. [Relaciones entre Requisitos](#8-relaciones-entre-requisitos)
 9. [Capacidad del Equipo](#9-cálculo-de-la-capacidad-del-equipo)
-
+10. [Priorización de Requisitos](#10-priorización -de-requisitos)
+11. [Estimación del Proyecto](#11-estimación -del-proyecto)
+12. [Definición de la Planificación](#12-definición -de-la-planificación)
+13. [Cálculo del Coste del Proyecto](#13-cálculo-del-coste-del-proyecto)
 ---
 
 ## 1. Definición de la Empresa de Desarrollo Software
@@ -744,7 +747,7 @@ RF-TRA-01 (Búsqueda) ← TRANSVERSAL
 
 ---
 
-## 10. PRIORIZACIÓN DE REQUISITOS
+## 10. Priorización de Requisitos
 
 | ID         | Requisito                       | Tipo         | Prioridad (0–10) | Estimación (horas) | Sprint |
 |------------|---------------------------------|-------------|-----------------|------------------|--------|
@@ -789,7 +792,7 @@ RF-TRA-01 (Búsqueda) ← TRANSVERSAL
 
 ---
 
-## 11. ESTIMACIÓN DEL PROYECTO
+## 11. Estimación del Proyecto
 
 ### 11.1. Número y duración de los sprints
 Se realizarán tres Sprints, cada uno con una duración de 1 semana.  
@@ -829,11 +832,11 @@ El proyecto se considerará exitoso si cumple:
 
 ---
 
-## 12. DEFINICIÓN DE LA PLANIFICACIÓN
+## 12. Definición de la Planificación
 
 ---
 
-## 13. CÁLCULO DEL COSTE DEL PROYECTO
+## 13. Cálculo del Coste del Proyecto
 
 ### 13.1 Costes de Personal
 Tarifa por hora según rol:  
