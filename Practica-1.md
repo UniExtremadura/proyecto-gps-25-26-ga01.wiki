@@ -10,9 +10,9 @@
 7. [Granularidad de Requisitos](#7-granularidad-de-requisitos)
 8. [Relaciones entre Requisitos](#8-relaciones-entre-requisitos)
 9. [Capacidad del Equipo](#9-cálculo-de-la-capacidad-del-equipo)
-10. [Priorización de Requisitos](#10-priorización -de-requisitos)
-11. [Estimación del Proyecto](#11-estimación -del-proyecto)
-12. [Definición de la Planificación](#12-definición -de-la-planificación)
+10. [Priorización de Requisitos](#10-priorización-de-requisitos)
+11. [Estimación del Proyecto](#11-estimación-del-proyecto)
+12. [Definición de la Planificación](#12-definición-de-la-planificación)
 13. [Cálculo del Coste del Proyecto](#13-cálculo-del-coste-del-proyecto)
 ---
 
