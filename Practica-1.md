@@ -835,6 +835,8 @@ El proyecto se considerará exitoso si cumple:
 
 ## 12. Definición de la Planificación
 
+![alt][Captura de pantalla 2025-10-14 170621.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/main/Captura%20de%20pantalla%202025-10-14%20170621.png)(url)
+![alt][Captura de pantalla 2025-10-14 171518.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/main/Captura%20de%20pantalla%202025-10-14%20171518.png)(url)
 ---
 
 ## 13. Cálculo del Coste del Proyecto
