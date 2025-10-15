@@ -223,17 +223,7 @@ Una tarea está completada cuando:
 > - Opción de registro visible
 > - Reproductor nativo integrado
 
-##### RF-INV-03: Búsqueda básica
-> **Necesidad**: Encontrar contenido específico
-
-> **Historia de usuario**: Como invitado, quiero buscar canciones, álbumes y artistas para encontrar contenido que me interese
-
-> **Criterios de aceptación**:
-> - Barra de búsqueda funcional
-> - Resultados muestran: canciones, álbumes, artistas
-> - Máximo 15 resultados por categoría
-
-##### RF-INV-04: Registro de usuario
+##### RF-INV-03: Registro de usuario
 > **Necesidad**: Convertir invitados en miembros
 
 > **Historia de usuario**: Como invitado, quiero registrarme en la plataforma para acceder a funcionalidades completas
@@ -244,7 +234,7 @@ Una tarea está completada cuando:
 > - Opción de registro como Miembro o Artista
 > - Confirmación de registro por email (simulado)
 
-##### RF-INV-05: Inicio de sesión
+##### RF-INV-04: Inicio de sesión
 > **Necesidad**: Acceder a cuenta existente
 
 > **Historia de usuario**: Como invitado con cuenta, quiero iniciar sesión para acceder a mi perfil
