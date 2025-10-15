@@ -202,400 +202,400 @@ Una tarea está completada cuando:
 #### RF-INV: Requisitos para Invitados
 
 ##### RF-INV-01: Visualizar contenido limitado
-**Necesidad**: Los invitados necesitan probar la plataforma antes de registrarse
+> **Necesidad**: Los invitados necesitan probar la plataforma antes de registrarse
 
-**Historia de usuario**: Como invitado, quiero poder ver canciones y álbumes destacados en la pantalla de inicio para conocer el contenido disponible
+> **Historia de usuario**: Como invitado, quiero poder ver canciones y álbumes destacados en la pantalla de inicio para conocer el contenido disponible
 
-**Criterios de aceptación**:
-- Mostrar top 10 canciones trending
-- Mostrar últimos lanzamientos
-- Mostrar listado de géneros
-- Navegación fluida entre pantallas
+> **Criterios de aceptación**:
+> - Mostrar top 10 canciones trending
+> - Mostrar últimos lanzamientos
+> - Mostrar listado de géneros
+> - Navegación fluida entre pantallas
 
 ##### RF-INV-02: Reproducción limitada
-**Necesidad**: Permitir preview sin dar acceso completo
+> **Necesidad**: Permitir preview sin dar acceso completo
 
-**Historia de usuario**: Como invitado, quiero poder reproducir 10 segundos de una canción para decidir si me interesa
+> **Historia de usuario**: Como invitado, quiero poder reproducir 10 segundos de una canción para decidir si me interesa
 
-**Criterios de aceptación**:
-- Reproducción limitada a 10 segundos
-- Mensaje indicando limitación
-- Opción de registro visible
-- Reproductor nativo integrado
+> **Criterios de aceptación**:
+> - Reproducción limitada a 10 segundos
+> - Mensaje indicando limitación
+> - Opción de registro visible
+> - Reproductor nativo integrado
 
 ##### RF-INV-03: Búsqueda básica
-**Necesidad**: Encontrar contenido específico
+> **Necesidad**: Encontrar contenido específico
 
-**Historia de usuario**: Como invitado, quiero buscar canciones, álbumes y artistas para encontrar contenido que me interese
+> **Historia de usuario**: Como invitado, quiero buscar canciones, álbumes y artistas para encontrar contenido que me interese
 
-**Criterios de aceptación**:
-- Barra de búsqueda funcional
-- Resultados muestran: canciones, álbumes, artistas
-- Máximo 15 resultados por categoría
+> **Criterios de aceptación**:
+> - Barra de búsqueda funcional
+> - Resultados muestran: canciones, álbumes, artistas
+> - Máximo 15 resultados por categoría
 
 ##### RF-INV-04: Registro de usuario
-**Necesidad**: Convertir invitados en miembros
+> **Necesidad**: Convertir invitados en miembros
 
-**Historia de usuario**: Como invitado, quiero registrarme en la plataforma para acceder a funcionalidades completas
+> **Historia de usuario**: Como invitado, quiero registrarme en la plataforma para acceder a funcionalidades completas
 
-**Criterios de aceptación**:
-- Formulario con: email, contraseña, nombre, fecha nacimiento
-- Validación de email único
-- Opción de registro como Miembro o Artista
-- Confirmación de registro por email (simulado)
+> **Criterios de aceptación**:
+> - Formulario con: email, contraseña, nombre, fecha nacimiento
+> - Validación de email único
+> - Opción de registro como Miembro o Artista
+> - Confirmación de registro por email (simulado)
 
 ##### RF-INV-05: Inicio de sesión
-**Necesidad**: Acceder a cuenta existente
+> **Necesidad**: Acceder a cuenta existente
 
-**Historia de usuario**: Como invitado con cuenta, quiero iniciar sesión para acceder a mi perfil
+> **Historia de usuario**: Como invitado con cuenta, quiero iniciar sesión para acceder a mi perfil
 
-**Criterios de aceptación**:
-- Formulario con email y contraseña
-- Validación de credenciales
-- Redirección según rol (Miembro/Artista/Admin)
-- Mensaje de error si credenciales incorrectas
+> **Criterios de aceptación**:
+> - Formulario con email y contraseña
+> - Validación de credenciales
+> - Redirección según rol (Miembro/Artista/Admin)
+> - Mensaje de error si credenciales incorrectas
 
 ---
 
 #### RF-MIE: Requisitos para Miembros
 
 ##### RF-MIE-01: Reproducción completa
-**Necesidad**: Acceder a música comprada
+> **Necesidad**: Acceder a música comprada
 
-**Historia de usuario**: Como miembro, quiero reproducir canciones completas que he comprado para disfrutar de la música
+> **Historia de usuario**: Como miembro, quiero reproducir canciones completas que he comprado para disfrutar de la música
 
-**Criterios de aceptación**:
-- Reproducción completa sin límites
-- Controles: play, pause, siguiente, anterior
-- Barra de progreso funcional
-- Control de volumen
-- Reproducción en background (música sigue cuando app en segundo plano)
+> **Criterios de aceptación**:
+> - Reproducción completa sin límites
+> - Controles: play, pause, siguiente, anterior
+> - Barra de progreso funcional
+> - Control de volumen
+> - Reproducción en background (música sigue cuando app en segundo plano)
 
 ##### RF-MIE-02: Gestión de biblioteca
-**Necesidad**: Organizar música comprada
+> **Necesidad**: Organizar música comprada
 
-**Historia de usuario**: Como miembro, quiero ver mi biblioteca personal para acceder rápidamente a mi música comprada
+> **Historia de usuario**: Como miembro, quiero ver mi biblioteca personal para acceder rápidamente a mi música comprada
 
-**Criterios de aceptación**:
-- Vista de canciones compradas
-- Vista de álbumes comprados
-- Filtros por: género, artista, fecha de compra
-- Ordenación por: título, artista, fecha
+> **Criterios de aceptación**:
+> - Vista de canciones compradas
+> - Vista de álbumes comprados
+> - Filtros por: género, artista, fecha de compra
+> - Ordenación por: título, artista, fecha
 
 ##### RF-MIE-03: Crear listas de reproducción
-**Necesidad**: Organizar música según preferencias
+> **Necesidad**: Organizar música según preferencias
 
-**Historia de usuario**: Como miembro, quiero crear listas de reproducción personalizadas para organizar mi música por mood o ocasión
+> **Historia de usuario**: Como miembro, quiero crear listas de reproducción personalizadas para organizar mi música por mood o ocasión
 
-**Criterios de aceptación**:
-- Crear lista con nombre
-- Añadir/eliminar canciones de la lista
-- Editar nombre de lista
-- Eliminar lista
-- Ver todas mis listas
+> **Criterios de aceptación**:
+> - Crear lista con nombre
+> - Añadir/eliminar canciones de la lista
+> - Editar nombre de lista
+> - Eliminar lista
+> - Ver todas mis listas
 
 ##### RF-MIE-04: Valorar contenido
-**Necesidad**: Expresar opinión sobre música
+> **Necesidad**: Expresar opinión sobre música
 
-**Historia de usuario**: Como miembro, quiero valorar canciones y álbumes que he comprado para ayudar a otros usuarios
+> **Historia de usuario**: Como miembro, quiero valorar canciones y álbumes que he comprado para ayudar a otros usuarios
 
-**Criterios de aceptación**:
-- Puntuación de 1-5 estrellas
-- Comentario opcional (max 500 caracteres)
-- Solo si ha comprado el contenido
-- Editar/eliminar propia valoración
+> **Criterios de aceptación**:
+> - Puntuación de 1-5 estrellas
+> - Comentario opcional (max 500 caracteres)
+> - Solo si ha comprado el contenido
+> - Editar/eliminar propia valoración
 
 ##### RF-MIE-05: Búsqueda avanzada
-**Necesidad**: Encontrar contenido específico
+> **Necesidad**: Encontrar contenido específico
 
-**Historia de usuario**: Como miembro, quiero buscar contenido con filtros avanzados para encontrar exactamente lo que busco
+> **Historia de usuario**: Como miembro, quiero buscar contenido con filtros avanzados para encontrar exactamente lo que busco
 
-**Criterios de aceptación**:
-- Filtros: género, precio, fecha lanzamiento
-- Ordenación: popularidad, precio, fecha
-- Resultados ilimitados con paginación
+> **Criterios de aceptación**:
+> - Filtros: género, precio, fecha lanzamiento
+> - Ordenación: popularidad, precio, fecha
+> - Resultados ilimitados con paginación
 
 ##### RF-MIE-06: Comprar contenido
-**Necesidad**: Adquirir licencias de música
+> **Necesidad**: Adquirir licencias de música
 
-**Historia de usuario**: Como miembro, quiero comprar canciones o álbumes para poder escucharlos y descargarlos
+> **Historia de usuario**: Como miembro, quiero comprar canciones o álbumes para poder escucharlos y descargarlos
 
-**Criterios de aceptación**:
-- Añadir al carrito
-- Ver carrito con resumen
-- Proceso de pago (simulado)
-- Confirmación de compra
-- Contenido disponible inmediatamente en biblioteca
+> **Criterios de aceptación**:
+> - Añadir al carrito
+> - Ver carrito con resumen
+> - Proceso de pago (simulado)
+> - Confirmación de compra
+> - Contenido disponible inmediatamente en biblioteca
 
 ##### RF-MIE-07: Descargar contenido
-**Necesidad**: Descargar música comprada
+> **Necesidad**: Descargar música comprada
 
-**Historia de usuario**: Como miembro, quiero descargar canciones y álbumes comprados
+> **Historia de usuario**: Como miembro, quiero descargar canciones y álbumes comprados
 
-**Criterios de aceptación**:
-- Botón de descarga visible solo en contenido comprado
-- Descarga en formato original
-- Registro de descargas realizadas
+> **Criterios de aceptación**:
+> - Botón de descarga visible solo en contenido comprado
+> - Descarga en formato original
+> - Registro de descargas realizadas
 
 ##### RF-MIE-08: Gestionar perfil
-**Necesidad**: Actualizar información personal
+> **Necesidad**: Actualizar información personal
 
-**Historia de usuario**: Como miembro, quiero editar mi perfil para mantener mi información actualizada
+> **Historia de usuario**: Como miembro, quiero editar mi perfil para mantener mi información actualizada
 
-**Criterios de aceptación**:
-- Editar: nombre, apellidos, username, email, fecha nacimiento
-- Cambiar foto de perfil
-- Cambiar contraseña
-- Ver historial de compras
-- Lista de artistas seguidos
+> **Criterios de aceptación**:
+> - Editar: nombre, apellidos, username, email, fecha nacimiento
+> - Cambiar foto de perfil
+> - Cambiar contraseña
+> - Ver historial de compras
+> - Lista de artistas seguidos
 
 ##### RF-MIE-09: Recibir recomendaciones
-**Necesidad**: Descubrir nueva música
+> **Necesidad**: Descubrir nueva música
 
-**Historia de usuario**: Como miembro, quiero recibir recomendaciones personalizadas basadas en mis gustos para descubrir nueva música
+> **Historia de usuario**: Como miembro, quiero recibir recomendaciones personalizadas basadas en mis gustos para descubrir nueva música
 
-**Criterios de aceptación**:
-- Analizar biblioteca y valoraciones del usuario
-- Sugerir canciones/álbumes similares
-- Sugerir nuevos artistas relacionados
-- Actualizar recomendaciones semanalmente
+> **Criterios de aceptación**:
+> - Analizar biblioteca y valoraciones del usuario
+> - Sugerir canciones/álbumes similares
+> - Sugerir nuevos artistas relacionados
+> - Actualizar recomendaciones semanalmente
 
 ##### RF-MIE-10: Seguir artistas
-**Necesidad**: Añadir artistas favoritos
+> **Necesidad**: Añadir artistas favoritos
 
-**Historia de usuario**: Como miembro, quiero seguir a mis artistas favoritos
+> **Historia de usuario**: Como miembro, quiero seguir a mis artistas favoritos
 
-**Criterios de aceptación**:
-- Botón "Seguir" en perfil de artista
-- Ver lista de artistas seguidos en mi perfil
-- Dejar de seguir
+> **Criterios de aceptación**:
+> - Botón "Seguir" en perfil de artista
+> - Ver lista de artistas seguidos en mi perfil
+> - Dejar de seguir
 
 ---
 
 #### RF-ART: Requisitos para Artistas
 
 ##### RF-ART-01: Gestión de perfil artístico
-**Necesidad**: Presentarse profesionalmente
+> **Necesidad**: Presentarse profesionalmente
 
-**Historia de usuario**: Como artista, quiero gestionar mi perfil artístico para presentar mi identidad musical al público
+> **Historia de usuario**: Como artista, quiero gestionar mi perfil artístico para presentar mi identidad musical al público
 
-**Criterios de aceptación**:
-- Editar: nombre artístico, username artístico, biografía
-- Subir foto de perfil y banner
-- Añadir enlaces a redes sociales
-- Ver número de seguidores
-- Configurar cuenta bancaria (simulado)
+> **Criterios de aceptación**:
+> - Editar: nombre artístico, username artístico, biografía
+> - Subir foto de perfil y banner
+> - Añadir enlaces a redes sociales
+> - Ver número de seguidores
+> - Configurar cuenta bancaria (simulado)
 
 ##### RF-ART-02: Subir canciones
-**Necesidad**: Publicar contenido musical
+> **Necesidad**: Publicar contenido musical
 
-**Historia de usuario**: Como artista, quiero subir canciones a la plataforma para venderlas a usuarios
+> **Historia de usuario**: Como artista, quiero subir canciones a la plataforma para venderlas a usuarios
 
-**Criterios de aceptación**:
-- Formulario: título, descripción, género(s), fecha lanzamiento, precio
-- Seleccionar archivo audio desde almacenamiento del dispositivo (.mp3, .wav, .flac, .midi)
-- Subir portada (imagen) desde galería o cámara
-- Especificar álbum al que pertenece (opcional)
-- Añadir colaboradores
-- Vista previa antes de publicar
-- Barra de progreso durante subida
+> **Criterios de aceptación**:
+> - Formulario: título, descripción, género(s), fecha lanzamiento, precio
+> - Seleccionar archivo audio desde almacenamiento del dispositivo (.mp3, .wav, .flac, .midi)
+> - Subir portada (imagen) desde galería o cámara
+> - Especificar álbum al que pertenece (opcional)
+> - Añadir colaboradores
+> - Vista previa antes de publicar
+> - Barra de progreso durante subida
 
 ##### RF-ART-03: Subir álbumes
-**Necesidad**: Agrupar canciones
+> **Necesidad**: Agrupar canciones
 
-**Historia de usuario**: Como artista, quiero crear álbumes para agrupar mis canciones y venderlas como colección
+> **Historia de usuario**: Como artista, quiero crear álbumes para agrupar mis canciones y venderlas como colección
 
-**Criterios de aceptación**:
-- Formulario: título, descripción, género(s), año, precio total
-- Seleccionar canciones existentes o subir nuevas
-- Subir portada del álbum
-- Definir orden de canciones
-- Añadir colaboradores al álbum
+> **Criterios de aceptación**:
+> - Formulario: título, descripción, género(s), año, precio total
+> - Seleccionar canciones existentes o subir nuevas
+> - Subir portada del álbum
+> - Definir orden de canciones
+> - Añadir colaboradores al álbum
 
 ##### RF-ART-04: Gestionar contenido publicado
-**Necesidad**: Mantener catálogo actualizado
+> **Necesidad**: Mantener catálogo actualizado
 
-**Historia de usuario**: Como artista, quiero editar o eliminar mis canciones y álbumes para mantener mi catálogo actualizado
+> **Historia de usuario**: Como artista, quiero editar o eliminar mis canciones y álbumes para mantener mi catálogo actualizado
 
-**Criterios de aceptación**:
-- Ver lista de todo mi contenido
-- Editar metadata de canciones/álbumes
-- Cambiar precio
-- Ocultar/mostrar contenido
-- Eliminar contenido (solo si no tiene ventas)
-- Historial de modificaciones
+> **Criterios de aceptación**:
+> - Ver lista de todo mi contenido
+> - Editar metadata de canciones/álbumes
+> - Cambiar precio
+> - Ocultar/mostrar contenido
+> - Eliminar contenido (solo si no tiene ventas)
+> - Historial de modificaciones
 
 ##### RF-ART-05: Ver estadísticas
-**Necesidad**: Analizar rendimiento
+> **Necesidad**: Analizar rendimiento
 
-**Historia de usuario**: Como artista, quiero ver estadísticas de mi música para entender qué contenido funciona mejor
+> **Historia de usuario**: Como artista, quiero ver estadísticas de mi música para entender qué contenido funciona mejor
 
-**Criterios de aceptación**:
-- Dashboard con:
-  - Número de reproducciones por canción
-  - Ventas totales y por ítem
-  - Valoraciones promedio
-  - Comentarios recientes
-  - Evolución temporal (gráficos)
-  - Número de seguidores nuevos
-- Filtros por: canción, álbum, rango de fechas
-- Exportar datos a CSV
+> **Criterios de aceptación**:
+> - Dashboard con:
+>   - Número de reproducciones por canción
+>   - Ventas totales y por ítem
+>   - Valoraciones promedio
+>   - Comentarios recientes
+>   - Evolución temporal (gráficos)
+>   - Número de seguidores nuevos
+> - Filtros por: canción, álbum, rango de fechas
+> - Exportar datos a CSV
 
 ##### RF-ART-06: Gestionar colaboraciones
-**Necesidad**: Trabajar con otros artistas
+> **Necesidad**: Trabajar con otros artistas
 
-**Historia de usuario**: Como artista, quiero añadir colaboradores a mis canciones y álbumes para dar crédito y compartir ganancias
+> **Historia de usuario**: Como artista, quiero añadir colaboradores a mis canciones y álbumes para dar crédito y compartir ganancias
 
-**Criterios de aceptación**:
-- Añadir artistas colaboradores por username
-- Especificar rol: feat., productor, compositor
-- Definir porcentaje de ganancias
-- Los colaboradores deben aceptar
-- Ver historial de colaboraciones
+> **Criterios de aceptación**:
+> - Añadir artistas colaboradores por username
+> - Especificar rol: feat., productor, compositor
+> - Definir porcentaje de ganancias
+> - Los colaboradores deben aceptar
+> - Ver historial de colaboraciones
 
 ##### RF-ART-07: Acceso a Studio
-**Necesidad**: Centralizar gestión artística
+> **Necesidad**: Centralizar gestión artística
 
-**Historia de usuario**: Como artista, quiero acceder a una vista Studio específica para gestionar todo mi contenido desde un solo lugar
+> **Historia de usuario**: Como artista, quiero acceder a una vista Studio específica para gestionar todo mi contenido desde un solo lugar
 
-**Criterios de aceptación**:
-- Menú de navegación con enlace "Studio"
-- Dashboard con resumen de:
-  - Contenido publicado
-  - Estadísticas recientes
-  - Notificaciones relevantes
-- Acceso rápido a: subir contenido, ver estadísticas, gestionar perfil
+> **Criterios de aceptación**:
+> - Menú de navegación con enlace "Studio"
+> - Dashboard con resumen de:
+>   - Contenido publicado
+>   - Estadísticas recientes
+>   - Notificaciones relevantes
+> - Acceso rápido a: subir contenido, ver estadísticas, gestionar perfil
 
 ---
 
 #### RF-ADM: Requisitos para Administradores
 
 ##### RF-ADM-01: Gestionar géneros musicales
-**Necesidad**: Mantener catálogo de géneros actualizado
+> **Necesidad**: Mantener catálogo de géneros actualizado
 
-**Historia de usuario**: Como administrador, quiero agregar, editar o eliminar géneros musicales para mantener la clasificación de contenido organizada
+> **Historia de usuario**: Como administrador, quiero agregar, editar o eliminar géneros musicales para mantener la clasificación de contenido organizada
 
-**Criterios de aceptación**:
-- Crear nuevo género con nombre único
-- Editar nombre de género existente
-- Eliminar género (solo si no tiene contenido asociado)
-- Ver lista completa de géneros
+> **Criterios de aceptación**:
+> - Crear nuevo género con nombre único
+> - Editar nombre de género existente
+> - Eliminar género (solo si no tiene contenido asociado)
+> - Ver lista completa de géneros
 
 ##### RF-ADM-02: Moderar contenido
-**Necesidad**: Controlar calidad y legalidad del contenido
+> **Necesidad**: Controlar calidad y legalidad del contenido
 
-**Historia de usuario**: Como administrador, quiero revisar y moderar contenido subido para asegurar calidad y cumplimiento de políticas
+> **Historia de usuario**: Como administrador, quiero revisar y moderar contenido subido para asegurar calidad y cumplimiento de políticas
 
-**Criterios de aceptación**:
-- Ver contenido pendiente de aprobación
-- Aprobar/rechazar canciones y álbumes
-- Ocultar contenido inapropiado
-- Eliminar contenido que viole políticas
-- Notificar a artista sobre moderación
+> **Criterios de aceptación**:
+> - Ver contenido pendiente de aprobación
+> - Aprobar/rechazar canciones y álbumes
+> - Ocultar contenido inapropiado
+> - Eliminar contenido que viole políticas
+> - Notificar a artista sobre moderación
 
 ##### RF-ADM-03: Gestionar usuarios
-**Necesidad**: Administrar cuentas de usuarios
+> **Necesidad**: Administrar cuentas de usuarios
 
-**Historia de usuario**: Como administrador, quiero gestionar cuentas de usuarios para resolver problemas y aplicar políticas
+> **Historia de usuario**: Como administrador, quiero gestionar cuentas de usuarios para resolver problemas y aplicar políticas
 
-**Criterios de aceptación**:
-- Ver lista de todos los usuarios
-- Filtrar por: rol, fecha registro, estado
-- Suspender/activar cuentas
-- Ver actividad reciente de usuario
-- Eliminar cuenta de usuario (si no cumple normas éticas)
+> **Criterios de aceptación**:
+> - Ver lista de todos los usuarios
+> - Filtrar por: rol, fecha registro, estado
+> - Suspender/activar cuentas
+> - Ver actividad reciente de usuario
+> - Eliminar cuenta de usuario (si no cumple normas éticas)
 
 ##### RF-ADM-04: Ver métricas globales
-**Necesidad**: Analizar rendimiento de la plataforma
+> **Necesidad**: Analizar rendimiento de la plataforma
 
-**Historia de usuario**: Como administrador, quiero ver métricas globales de la plataforma para tomar decisiones estratégicas
+> **Historia de usuario**: Como administrador, quiero ver métricas globales de la plataforma para tomar decisiones estratégicas
 
-**Criterios de aceptación**:
-- Dashboard con:
-  - Usuarios registrados (total y nuevos)
-  - Contenido publicado (canciones/álbumes)
-  - Ventas totales y tendencias
-  - Canciones más populares (trending)
-  - Artistas más exitosos
-  - Géneros más populares
-- Filtros por rango de fechas
-- Gráficos de evolución temporal
+> **Criterios de aceptación**:
+> - Dashboard con:
+>   - Usuarios registrados (total y nuevos)
+>   - Contenido publicado (canciones/álbumes)
+>   - Ventas totales y tendencias
+>   - Canciones más populares (trending)
+>   - Artistas más exitosos
+>   - Géneros más populares
+> - Filtros por rango de fechas
+> - Gráficos de evolución temporal
 
 ##### RF-ADM-05: Gestionar contenido destacado
-**Necesidad**: Curar experiencia de inicio
+> **Necesidad**: Curar experiencia de inicio
 
-**Historia de usuario**: Como administrador, quiero seleccionar contenido destacado para la página de inicio para mejorar la experiencia de usuarios nuevos
+> **Historia de usuario**: Como administrador, quiero seleccionar contenido destacado para la página de inicio para mejorar la experiencia de usuarios nuevos
 
-**Criterios de aceptación**:
-- Seleccionar canciones/álbumes para sección destacados
-- Ordenar elementos destacados
-- Establecer fechas de inicio/fin de destacado
-- Vista previa de página de inicio
+> **Criterios de aceptación**:
+> - Seleccionar canciones/álbumes para sección destacados
+> - Ordenar elementos destacados
+> - Establecer fechas de inicio/fin de destacado
+> - Vista previa de página de inicio
 
 ---
 
 ### 6.2 Requisitos Funcionales Transversales
 
 #### RF-TRA-01: Motor de búsqueda
-**Necesidad**: Sistema centralizado de búsqueda
+> **Necesidad**: Sistema centralizado de búsqueda
 
-**Historia de usuario**: Como usuario de cualquier tipo, quiero buscar contenido en la plataforma de forma rápida y precisa
+> **Historia de usuario**: Como usuario de cualquier tipo, quiero buscar contenido en la plataforma de forma rápida y precisa
 
-**Criterios de aceptación**:
-- Búsqueda por: título canción, título álbum, nombre artista, género
-- Resultados categorizados (canciones, álbumes, artistas)
-- Búsqueda con autocompletado
-- Resultados ordenados por relevancia
+> **Criterios de aceptación**:
+> - Búsqueda por: título canción, título álbum, nombre artista, género
+> - Resultados categorizados (canciones, álbumes, artistas)
+> - Búsqueda con autocompletado
+> - Resultados ordenados por relevancia
 
 #### RF-TRA-02: Sistema de notificaciones
-**Necesidad**: Mantener usuarios informados
+> **Necesidad**: Mantener usuarios informados
 
-**Historia de usuario**: Como usuario, quiero recibir notificaciones sobre eventos relevantes
+> **Historia de usuario**: Como usuario, quiero recibir notificaciones sobre eventos relevantes
 
-**Criterios de aceptación**:
-- Notificaciones push en la aplicación
-- Tipos de notificaciones:
-  - Nuevo lanzamiento de artista seguido
-  - Confirmación de compra
+> **Criterios de aceptación**:
+> - Notificaciones push en la aplicación
+> - Tipos de notificaciones:
+>   - Nuevo lanzamiento de artista seguido
+>   - Confirmación de compra
 
 #### RF-TRA-03: Sistema de carrito de compra
-**Necesidad**: Gestionar compras múltiples
+> **Necesidad**: Gestionar compras múltiples
 
-**Historia de usuario**: Como miembro, quiero añadir múltiples productos a un carrito para comprarlos en una sola transacción
+> **Historia de usuario**: Como miembro, quiero añadir múltiples productos a un carrito para comprarlos en una sola transacción
 
-**Criterios de aceptación**:
-- Añadir canciones/álbumes al carrito
-- Ver resumen del carrito
-- Eliminar ítems del carrito
-- Calcular precio total
-- Persistir carrito entre sesiones
-- Proceder al pago
+> **Criterios de aceptación**:
+> - Añadir canciones/álbumes al carrito
+> - Ver resumen del carrito
+> - Eliminar ítems del carrito
+> - Calcular precio total
+> - Persistir carrito entre sesiones
+> - Proceder al pago
 
 #### RF-TRA-04: Sistema de pagos
-**Necesidad**: Procesar transacciones
+> **Necesidad**: Procesar transacciones
 
-**Historia de usuario**: Como miembro, quiero completar compras de forma segura
+> **Historia de usuario**: Como miembro, quiero completar compras de forma segura
 
-**Criterios de aceptación**:
-- Integración con pasarela de pago (simulada)
-- Métodos: tarjeta de crédito, Stripe (simulados)
-- Confirmación de pago
-- Generación de recibo/factura
-- Historial de pagos en perfil
-- Manejo de errores de pago
+> **Criterios de aceptación**:
+> - Integración con pasarela de pago (simulada)
+> - Métodos: tarjeta de crédito, Stripe (simulados)
+> - Confirmación de pago
+> - Generación de recibo/factura
+> - Historial de pagos en perfil
+> - Manejo de errores de pago
 
 #### RF-TRA-05: Gestión de archivos multimedia
-**Necesidad**: Almacenar y servir contenido
+> **Necesidad**: Almacenar y servir contenido
 
-**Historia de usuario**: Como sistema, necesito gestionar archivos de audio e imágenes de forma eficiente
+> **Historia de usuario**: Como sistema, necesito gestionar archivos de audio e imágenes de forma eficiente
 
-**Criterios de aceptación**:
-- Subida de archivos de audio: .mp3, .wav, .flac, .midi
-- Subida de imágenes: .jpg, .png, .webp
-- Validación de formato y tamaño
-- Almacenamiento en servicio externo (S3, Cloudinary, etc.)
-- Streaming de audio eficiente
-- Compresión de imágenes automática
+> **Criterios de aceptación**:
+> - Subida de archivos de audio: .mp3, .wav, .flac, .midi
+> - Subida de imágenes: .jpg, .png, .webp
+> - Validación de formato y tamaño
+> - Almacenamiento en servicio externo (S3, Cloudinary, etc.)
+> - Streaming de audio eficiente
+> - Compresión de imágenes automática
 
 ---
 
