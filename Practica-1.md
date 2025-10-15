@@ -742,8 +742,8 @@ RF-TRA-01 (Búsqueda) ← TRANSVERSAL
 
 | ID           | Requisito                      | Tipo          | Prioridad (0–10) | Estimación (horas) | Sprint |
 |---------------|--------------------------------|----------------|------------------|--------------------|---------|
-| RF-INV-04     | Registro de usuario            | Funcional      | 10               | 10                 | 1       |
-| RF-INV-05     | Inicio de sesión               | Funcional      | 10               | 4                  | 1       |
+| RF-INV-03     | Registro de usuario            | Funcional      | 10               | 10                 | 1       |
+| RF-INV-04     | Inicio de sesión               | Funcional      | 10               | 4                  | 1       |
 | RF-INV-01     | Visualizar contenido limitado  | Funcional      | 9                | 8                  | 1       |
 | RF-ADM-01     | Gestionar géneros musicales    | Funcional      | 8                | 6                  | 1       |
 | RF-MIE-08     | Gestionar perfil               | Funcional      | 8                | 6                  | 1       |
@@ -826,7 +826,7 @@ El proyecto se considerará exitoso si cumple:
 ## 12. Definición de la Planificación
 
 ### Tabla de planificación Audira
-![Captura de pantalla 2025-10-14 170621.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/main/Captura%20de%20pantalla%202025-10-14%20170621.png)
+![Captura de pantalla 2025-10-15 111248.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/main/Captura%20de%20pantalla%202025-10-15%20111248.png)
 ![Captura de pantalla 2025-10-14 171518.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/main/Captura%20de%20pantalla%202025-10-14%20171518.png)
 
 ### Diagrama de Grantt
