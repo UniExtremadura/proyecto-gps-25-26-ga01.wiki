@@ -706,7 +706,6 @@ RF-ART-02 (Subir canciones) ← CRÍTICO
 └─→ RF-INV-01 (Visualización para invitados)
 
 RF-TRA-01 (Búsqueda) ← TRANSVERSAL
-├─→ RF-INV-03 (Búsqueda básica)
 └─→ RF-MIE-05 (Búsqueda avanzada)
 ```
 
