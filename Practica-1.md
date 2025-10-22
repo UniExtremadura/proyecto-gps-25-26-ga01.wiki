@@ -824,14 +824,26 @@ El proyecto se considerará exitoso si cumple:
 
 ## 12. Definición de la Planificación
 
-### Tabla de planificación Audira
-![Captura de pantalla 2025-10-15 111248.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/main/Captura%20de%20pantalla%202025-10-15%20111248.png)
-![Captura de pantalla 2025-10-14 171518.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/main/Captura%20de%20pantalla%202025-10-14%20171518.png)
+### Tabla de Planificación Audira
+![Proyecto Audira 1.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Proyecto%20Audira%201.png)
+![Proyecto Audira 2.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Proyecto%20Audira%202.png)
+
+### Tabla de Planificación de las Épicas
+![Epica1.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Epica1.png)
+![Epica2 1.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Epica2%201.png)
+![Epica2 2.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Epica2%202.png)
+![Epica3.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Epica3.png)
+![Epica4.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Epica4.png)
+![Epica5.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Epica5.png)
+
+### Tabla de Planificación Completa Sprint 1
+![SPR1 Completo 1.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/SPR1%20Completo%201.png)
+![SPR1 Completo 2.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/SPR1%20Completo%202.png)
 
 ### Diagrama de Grantt
-![Audira2.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/main/Audira2.png)
-![Audira3.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/main/Audira3.png)
-![Audira4.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/main/Audira4.png)
+![Audira2.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Audira2.png)
+![Audira3.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Audira3.png)
+![Audira4.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Audira4.png)
 
 ---
 
