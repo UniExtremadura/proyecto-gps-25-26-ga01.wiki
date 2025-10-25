@@ -17,31 +17,34 @@ El proceso de migración desde el archivo de *ProjectLibre* a *JIRA* se llevó a
 
 ### *Creación de épicas:*  
 Se definieron cinco épicas principales, correspondientes a los distintos roles o áreas funcionales del proyecto (*Funcionalidades Transversales, Artista, Administrador, Miembro e Invitado*).
+En las épicas no se ha asignado un responsable individual, ya que todo el grupo participa de forma conjunta en su desarrollo.  
+Por este motivo, se ha completado únicamente el campo *Equipo*, que representa al grupo como responsable global de cada épica.
 
 ### *Importación de Historias de Usuario (HU):*  
 - Cada HU se trasladó manualmente desde el modelo *Proyecto Audira* en ProjectLibre.  
-- Se incluyeron los campos de descripción, fechas de inicio y fin, responsable y equipo asociado.  
+- Se definieron los campos de Descripción, Subtareas, Actividades vinculadas, Fechas de Inicio y Fin, Responsable, Equipo asociado y los Story Point (las horas de trabajo estimadas para completar la tarea al completo).  
 - Las HU se distribuyeron entre los tres sprints del proyecto siguiendo la planificación original.
 
 ### *Definición de subtareas:*  
 - Las subtareas se extrajeron directamente del modelo *Modelo Épica* de ProjectLibre.  
 - Cada subtarea representa una acción específica necesaria para completar su HU.  
-- Se asignaron fechas y responsables manteniendo la coherencia con las HU correspondientes.
+- Se asignaron las fechas de inicio y vencimiento, su descripción, responsables y los Story points, manteniendo la coherencia con las HU correspondientes.
 
 ### *Asignación de personas:*  
-- En las HU desarrolladas por dos personas, las subtareas se repartieron equilibradamente según las horas estimadas, garantizando una carga de trabajo similar.  
+- En las HU donde participan dos o más personas, no se ha asignado un responsable concreto; como en las épicas, solo se ha completado el campo *Equipo* para reflejar la responsabilidad compartida del grupo.
+- En las HU desarrolladas por dos personas, en la asignación de las subtareas se repartieron equilibradamente según las horas estimadas, garantizando una carga de trabajo similar.  
 - En las HU individuales, las subtareas se asignaron directamente al responsable principal.  
 
 ### *Campos definidos en JIRA:*  
 
-|| *Campo* || *Fuente / Criterio* ||
-| *Descripción (HU)* | Extraída de la wiki del requisito correspondiente. |
-| *Descripción (Subtarea)* | Redacción breve de la acción a realizar. |
-| *Persona asignada* | Según el reparto acordado o la responsabilidad única. |
-| *Fecha de inicio* | Tomada del modelo *Proyecto Audira*. |
-| *Fecha de vencimiento* | Fecha final de la HU según ProjectLibre. |
-| *Team* | Equipo asociado en el modelo original. |
-| *Story Points / Esfuerzo* | Basado en el campo de trabajo del ProjectLibre. |
+* **Descripción (HU)**: Extraída de la wiki del requisito correspondiente.
+* **Descripción (Subtarea)**: Redacción breve de la acción a realizar.
+* **Actividades vinculadas**: Basado en el campo de Sucesores (Blocks) y Predecesores (is blocked by) según los modelos del ProjectLibre, solo se rellenará en las HU.
+* **Persona asignada**: Según el reparto acordado o la responsabilidad única.
+* **Fecha de inicio**: Tomada del modelo *Proyecto Audira*, la fecha de inicio de las Subtareas será la misma que la asignada en la HU a la que pertenece.
+* **Fecha de vencimiento**: Fecha final de la HU según ProjectLibre, respecto a las Subtareas será la misma que la asignada en la HU.
+* **Team**: Equipo asociado en el modelo original.
+* **Story Points / Esfuerzo**: Basado en el campo de trabajo (horas necesarias para completar la tarea) del ProjectLibre.
 
 ---
 ## 3. Análisis de la asignación (según informes de JIRA)
@@ -51,7 +54,7 @@ El análisis de dichos informes permitió comprobar lo siguiente:
 
 * Las horas totales de cada HU coinciden con la suma de las horas de sus subtareas, manteniendo la coherencia con ProjectLibre.  
 * La distribución de las tareas entre los miembros del equipo es equilibrada y coherente con los tiempos definidos.  
-* Los tres sprints presentan una carga de trabajo uniforme, lo que favorece la estabilidad y continuidad del desarrollo.  
+* Los tres sprints presentan una carga de trabajo en horas uniforme (aunque la cantidad de tareas entre los sprints sea muy diferente la suma del trabajo de cada sprint es similar), lo que favorece la estabilidad y continuidad del desarrollo.  
 * Las fechas de inicio y fin mantienen la planificación temporal establecida en el modelo original.  
 
 ---
