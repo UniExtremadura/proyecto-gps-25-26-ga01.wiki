@@ -2,7 +2,9 @@
 
 ## Tabla de Contenidos
 1. [Introducción](#1-Introducción)
-2. [...](#.-.-.)
+2. [Proceso seguido](#2-Proceso-seguido)
+3. [Análisis de la asignación (según informes de JIRA)](#3-Análisis-de-la-asignación-(-según-informes-de-JIRA-))
+4. [Conclusiones](#4-Conclusiones)
 ---
 ## 1. Introducción  
 El objetivo de esta práctica ha sido trasladar la planificación inicial del proyecto, definida en *ProjectLibre*, a la herramienta *JIRA*. En ella se han gestionado las *épicas*, *historias de usuario (HU)* y *subtareas*, manteniendo la correspondencia con el modelo de planificación temporal y de trabajo definido previamente.  
