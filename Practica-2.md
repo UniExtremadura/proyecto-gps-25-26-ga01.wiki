@@ -4,7 +4,8 @@
 1. [Introducción](#1-Introducción)
 2. [Proceso seguido](#2-Proceso-seguido)
 3. [Análisis de la asignación (según informes de JIRA)](#3-Análisis-de-la-asignación-(-según-informes-de-JIRA-))
-4. [Conclusiones](#4-Conclusiones)
+4. [Diagrama de Flujo Acumulado](#4-Diagrama-de-Flujo-Acumulado)
+5. [Conclusiones](#5-Conclusiones)
 ---
 ## 1. Introducción  
 El objetivo de esta práctica ha sido trasladar la planificación inicial del proyecto, definida en *ProjectLibre*, a la herramienta *JIRA*. En ella se han gestionado las *épicas*, *historias de usuario (HU)* y *subtareas*, manteniendo la correspondencia con el modelo de planificación temporal y de trabajo definido previamente.  
@@ -60,7 +61,11 @@ El análisis de dichos informes permitió comprobar lo siguiente:
 * Las fechas de inicio y fin mantienen la planificación temporal establecida en el modelo original.  
 
 ---
-## 4. Conclusiones  
+## 4. Diagrama de Flujo Acumulado
+![DiagramaFlujoAcumulado.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/DiagramaFlujoAcumulado.png)
+
+---
+## 5. Conclusiones  
 
 * Se ha logrado trasladar con éxito toda la planificación y estructura de ProjectLibre a JIRA, manteniendo la consistencia de las HU y subtareas.  
 * El protocolo definido ha garantizado una correcta trazabilidad de la información y un reparto equitativo del esfuerzo entre los participantes.  
