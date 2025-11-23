@@ -14,6 +14,7 @@
     1. [Acta 5: Cambio de plataforma de despliegue](#acta-5-Cambio-de-plataforma-de-despliegue)
 6. [Actas de la sexta reunión](#actas-de-la-sexta-reunión)
     1. [Acta 6: Inicio Sprint 3](#acta-6-Inicio-Sprint-3)
+7. [Problemas encontrados al realizar el proyecto](#problemas-encontrados-al-realizar-el-proyecto)
 
 ---
 
@@ -172,3 +173,7 @@ Véase también: [Proyecto Jira GA01](https://ga01gps25.atlassian.net/jira/softw
 | Testing de la máquina Azure| Manahen García Garrido | Finalizado |
 
 Véase también: [Proyecto Jira GA01](https://ga01gps25.atlassian.net/jira/software/projects/GA01/boards/2)
+
+---
+
+## Problemas encontrados al realizar el proyecto
