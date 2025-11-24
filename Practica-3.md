@@ -14,7 +14,8 @@
     1. [Acta 5: Cambio de plataforma de despliegue](#acta-5-Cambio-de-plataforma-de-despliegue)
 6. [Actas de la sexta reunión](#actas-de-la-sexta-reunión)
     1. [Acta 6: Inicio Sprint 3](#acta-6-Inicio-Sprint-3)
-7. [Problemas encontrados al realizar el proyecto](#problemas-encontrados-al-realizar-el-proyecto)
+7. [Información del avance del proyecto](#Información-del-avance-del-proyecto)
+8. [Uso de Smartcommits y Merge](#Uso-de-Smartcommits-y-Merge)
 
 ---
 
@@ -176,4 +177,40 @@ Véase también: [Proyecto Jira GA01](https://ga01gps25.atlassian.net/jira/softw
 
 ---
 
-## Problemas encontrados al realizar el proyecto
+## Información del avance del proyecto
+
+Para mostrar el avance del proyecto, mediante Jira, se ha realizado la captura de diferentes gráficas, ubicadas en el apartado de "Resumen" del espacio:
+
+![Resumen%20de%20Estado.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Resumen%20de%20Estado.png)
+
+![Progreso%20de%20Epica1.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Progreso%20de%20Epica1.png)
+![Progreso%20de%20Epica2.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Progreso%20de%20Epica2.png)
+
+---
+
+## Uso de Smartcommits y Merge
+
+En este apartado se mostrará el uso de los commits y merge, los cuales están enlazados con Jira.
+
+Esto significa que cada vez que un miembro del grupo realice un commit de una subtarea o haga un pull de un una rama, deberá poner la ID de la subtarea e historia de usuario respectivamente.
+
+Para comprobar si se ha realizado con éxito el commit y se ha guardado en Jira, se tendrá que ver la siguiente vista en la subtarea:
+
+![Progreso%20Subtarea.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Progreso%20Subtarea.png)
+
+En el caso de las Historias de Usuario, están son representadas por las ramas y a la hora de hacer un pull a "develop" se mostrá la siguiente actualización en Jira:
+
+![Comprobaci%C3%B3n%20de%20estructura.png](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Comprobaci%C3%B3n%20de%20estructura.png)
+
+### Flujo del trabajo realizado
+
+A continuación se muestra la lista de commits, pulls y merges realizados, ya que debido a la estructura del proyecto no se puede estructurar como árbol:
+
+![Graph1](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph1.png)
+![Graph2](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph2.png)
+![Graph3](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph3.png)
+![Graph4](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph4.png)
+![Graph5](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph5.png)
+![Graph6](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph6.png)
+![Graph7](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph7.png)
+![Graph8](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph8.png)
