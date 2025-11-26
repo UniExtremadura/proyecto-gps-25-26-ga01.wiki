@@ -218,7 +218,7 @@ A continuación se muestra la lista de commits, pulls y merges realizados, ya qu
 
 ---
 
-##Problemas Encontrados
+## Problemas Encontrados
 
 Se ha tenido un error de seguridad.
 
