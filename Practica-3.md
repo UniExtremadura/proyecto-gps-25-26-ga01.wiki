@@ -16,6 +16,7 @@
     1. [Acta 6: Inicio Sprint 3](#acta-6-Inicio-Sprint-3)
 7. [Información del avance del proyecto](#Información-del-avance-del-proyecto)
 8. [Uso de Smartcommits y Merge](#Uso-de-Smartcommits-y-Merge)
+9. [Problemas encontrados](#Problemas-encontrados)
 
 ---
 
@@ -214,3 +215,13 @@ A continuación se muestra la lista de commits, pulls y merges realizados, ya qu
 ![Graph6](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph6.png)
 ![Graph7](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph7.png)
 ![Graph8](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Graph8.png)
+
+---
+
+##Problemas Encontrados
+
+Se ha tenido un error de seguridad.
+
+Al tener en los servicios de la base de datos en el puerto "5432:5432", Docker abre esos puertos a todo internet. Como la máquina tiene IP pública, cualquiera puede intentar conectarse. Por eso, al revisar las tablas existentes de la base de datos, existe una tabla llamada readme_to_recover (no creada por nosotros), esto significa que un bot entró y borró los datos y dejó esta nota: 
+
+![Hackeo%20de%20Azure.jpg](https://github.com/UniExtremadura/proyecto-gps-25-26-ga01/blob/Capturas-Wiki/Hackeo%20de%20Azure.jpg)
